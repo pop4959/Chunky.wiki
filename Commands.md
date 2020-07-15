@@ -4,7 +4,7 @@
 Starts a new chunk generation task
 
 **`chunky pause`**
-Pauses/stops the current chunk generation tasks
+Pauses/stops the current chunk generation tasks, and saves progress
 
 **`chunky continue`**
 Continues running current or saved chunk generation tasks
