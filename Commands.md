@@ -10,7 +10,7 @@ Pauses/stops the current chunk generation tasks, and saves progress
 Continues running current or saved chunk generation tasks
 
 **`chunky cancel`**
-Pauses/stops the current chunk generation tasks, and deleted saved chunk generation tasks
+Pauses/stops the current chunk generation tasks, and deletes any saved chunk generation tasks
 
 **`chunky world <world>`**
 Sets the current world target
