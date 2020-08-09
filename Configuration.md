@@ -1,6 +1,8 @@
 ## Configuration
 
 ```
+# Config version, used internally for auto-updating the config. Do not edit this.
+version: 1
 # The language that will be used, defaulting to English when a message has not been translated.
 # Currently supported: en (English), de (Deutsch).
 language: en
