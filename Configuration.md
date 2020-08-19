@@ -15,14 +15,15 @@ tasks:
   world:
     # Determines whether the task can be continued
     cancelled: false
-    # Determines how far from the center chunks generate
+    # The distance (in blocks) from the center to generate chunks
     radius: 500
-    # Center X coordinate
+    # X and Z coordinates for the center block
     x-center: 0
-    # Center Z coordinate
     z-center: 0
-    # Number of chunks generated so far
+    # Progress measured in number of chunks generated so far
     count: 2203
-    # Total time taken so far (in milliseconds)
+    # The pattern to generate chunks in
+    iterator: concentric
+    # Total time taken (in milliseconds) so far
     time: 28108
 ```
