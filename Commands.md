@@ -24,8 +24,8 @@ Sets the current center block location
 **`chunky radius <radius>`**
 Sets the current radius
 
-**`chunky pattern <concentric|loop|spiral>`**
-Set the generation pattern
+**`chunky pattern <pattern>`**
+Set the [generation pattern](https://github.com/pop4959/Chunky/wiki/Patterns)
 
 **`chunky silent`**
 Toggle displaying update messages
