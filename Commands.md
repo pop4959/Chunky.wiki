@@ -24,11 +24,11 @@ Sets the current center block location
 **`chunky radius <radius>`**
 Sets the current radius
 
-**`chunky pattern <pattern>`**
-Sets the current radius
+**`chunky shape <shape>`**
+Set the [shape](https://github.com/pop4959/Chunky/wiki/Shapes) to generate
 
 **`chunky pattern <pattern>`**
-Set the [shape](https://github.com/pop4959/Chunky/wiki/Shapes) to generate
+Set the generation [pattern](https://github.com/pop4959/Chunky/wiki/Patterns)
 
 **`chunky silent`**
 Toggle displaying update messages
