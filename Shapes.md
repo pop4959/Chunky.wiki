@@ -8,7 +8,9 @@ As such, if you are using a world border on your server, it is recommended to us
 
 The command for selecting a shape to generate is `chunky shape <shape>`.
 
-Below are some rendered images (as viewed using [Dynmap](https://www.spigotmc.org/resources/dynmap.274/)) showing how each shape looks when the world is fully generated. All of them use a radius of 2,000.
+Below are some rendered images (as viewed using [Dynmap](https://www.spigotmc.org/resources/dynmap.274/)) showing how each shape looks when the world is fully generated. All of these examples use a radius of 2,000 (`chunky radius 2000`).
+
+## Regular shapes
 
 ### Square (default)
 
@@ -46,7 +48,9 @@ Below are some rendered images (as viewed using [Dynmap](https://www.spigotmc.or
 | ------------- | ------------- |
 | ![](https://i.imgur.com/NfcwgrQ.png) | ![](https://i.imgur.com/cJrAN6e.png) |
 
-The below shapes also use a second radius of 1,000 (for the Z direction).
+## Other shapes
+
+The below examples also use a second radius of 1,000 for the Z direction (`chunky radius 2000 1000`).
 
 ### Rectangle
 
