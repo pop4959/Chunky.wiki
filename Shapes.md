@@ -46,6 +46,8 @@ Below are some rendered images (as viewed using [Dynmap](https://www.spigotmc.or
 | ------------- | ------------- |
 | ![](https://i.imgur.com/NfcwgrQ.png) | ![](https://i.imgur.com/cJrAN6e.png) |
 
+The below shapes also use a second radius of 1,000 (for the Z direction).
+
 ### Rectangle
 
 | Top-down View | Isometric View |
