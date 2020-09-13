@@ -45,3 +45,15 @@ Below are some rendered images (as viewed using [Dynmap](https://www.spigotmc.or
 | Top-down View | Isometric View |
 | ------------- | ------------- |
 | ![](https://i.imgur.com/NfcwgrQ.png) | ![](https://i.imgur.com/cJrAN6e.png) |
+
+### Rectangle
+
+| Top-down View | Isometric View |
+| ------------- | ------------- |
+| ![](https://i.imgur.com/VRdD3wF.png) | ![](https://i.imgur.com/CcrV7sP.png) |
+
+### Oval
+
+| Top-down View | Isometric View |
+| ------------- | ------------- |
+| ![](https://i.imgur.com/kRw5Xtc.png) | ![](https://i.imgur.com/UqLbFTv.png) |
