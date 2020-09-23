@@ -5,7 +5,7 @@
 version: 1
 # The language that will be used, defaulting to English when a message has not been translated.
 # Currently supported: en (English), bg (български), fr (Français), de (Deutsch), pt (Português), ru (русский),
-#                      zh_CN (简体中文), tr (Türkçe).
+#                      zh_CN (简体中文), es (Español), tr (Türkçe).
 language: en
 # Should saved tasks be automatically continued when the server is restarted?
 continue-on-restart: false
