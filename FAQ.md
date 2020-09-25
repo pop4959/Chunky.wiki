@@ -13,7 +13,7 @@ Chunky is designed to automatically run as fast as possible by default given the
 
 #### `Unknown registry key` / `No key position_predicate in MapLike`
 
-These are mostly harmless errors that can occur during chunk generation, which you can ignore. Some of them may be fixed by updating your server.
+These are mostly harmless errors that can occur during chunk generation, which you can ignore. However, some of them may also be fixed by updating your server.
 
 #### `java.lang.IllegalStateException: Asynchronous ChunkMapDistance::addPriorityTicket!`
 
