@@ -3,7 +3,7 @@
 #### How can I make chunks generate faster?
 
 Chunky is designed to automatically run as fast as possible by default given the server that it is running on. So if you want it to run faster, you need to use a faster server, which could mean either upgrading the hardware or software that it is running on. Here are a few things that are known to have the biggest impact on chunk generation performance:
-- Use a fast CPU with plenty of threads available. If your CPU is slow, chunk generation will also be slow. If you don't have enough threads, it will also be slower, as on 1.16.3 the server can utilize about 4 threads per world being generated simultaneously.
+- Use a fast CPU with plenty of threads available. If your CPU is slow, chunk generation will also be slow. Likewise if you don't have enough threads, it will also be slower, as on 1.16.3 the server can utilize about 4 threads per world being generated simultaneously.
 - Use an SSD. Random read/write speeds are much better on SSDs, which greatly benefits chunk I/O.
 - Give the server enough RAM. At least 2GB, but 4GB+ recommended. Shouldn't matter much past a certain threshold, you just need enough.
 - Use server software that supports asynchronous chunk generation, like [Paper](https://papermc.io/). This can make a huge impact on servers using a CPU with plenty of available threads, as it will leverage them.
