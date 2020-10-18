@@ -21,6 +21,9 @@ Automatically sets the center and radius based on the currently selected world
 **`chunky center <x> <z>`**
 Sets the current center block location
 
+**`chunky spawn`**
+Set the center to the spawn point
+
 **`chunky radius <radius>`**
 Sets the current radius
 
