@@ -9,6 +9,10 @@ Chunky is designed to automatically run as fast as possible by default given the
 - Use server software that supports asynchronous chunk generation, like [Paper](https://papermc.io/). This can make a huge impact on servers using a CPU with plenty of available threads, as it will leverage them.
 - Use [Aikar's flags](https://aikar.co/2018/07/02/tuning-the-jvm-g1gc-garbage-collector-flags-for-minecraft/) in your server startup script. The only things you should change unless you know what you are doing is the amount of memory and the name of the jar. These flags help with java memory garbage collection, and since chunk generation aggressively cycles through memory, this can be a huge help.
 
+#### Does Chunky delete chunks?
+
+No, it does not. If a chunk is already generated, it will be skipped. Chunks are never deleted.
+
 ## Known errors and warnings
 
 #### `Unknown registry key` / `No key position_predicate in MapLike`
