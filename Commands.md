@@ -27,6 +27,9 @@ Set the center to the spawn point
 **`chunky radius <radius>`**
 Sets the current radius
 
+**`chunky corners <x1> <z1> <x2> <z2>`**
+Set by corner coordinates
+
 **`chunky shape <shape>`**
 Set the [shape](https://github.com/pop4959/Chunky/wiki/Shapes) to generate
 
