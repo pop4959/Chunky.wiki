@@ -1,17 +1,21 @@
 ## Frequently Asked Questions
 
-#### How can I make chunks generate faster?
+#### Can I make chunks generate faster?
 
-Chunky is designed to automatically run as fast as possible by default given the server that it is running on. So if you want it to run faster, you need to use a faster server, which could mean either upgrading the hardware or software that it is running on. Here are a few things that are known to have the biggest impact on chunk generation performance:
-- Use a fast CPU with plenty of threads available. If your CPU is slow, chunk generation will also be slow. Likewise if you don't have enough threads, it will also be slower, as on 1.16.3 the server can utilize about 4 threads per world being generated simultaneously.
-- Use an SSD. Random read/write speeds are much better on SSDs, which greatly benefits chunk I/O.
-- Give the server enough RAM. At least 2GB, but 4GB+ recommended. Shouldn't matter much past a certain threshold, you just need enough.
-- Use server software that supports asynchronous chunk generation, like [Paper](https://papermc.io/). This can make a huge impact on servers using a CPU with plenty of available threads, as it will leverage them.
-- Use [Aikar's flags](https://aikar.co/2018/07/02/tuning-the-jvm-g1gc-garbage-collector-flags-for-minecraft/) in your server startup script. The only things you should change unless you know what you are doing is the amount of memory and the name of the jar. These flags help with java memory garbage collection, and since chunk generation aggressively cycles through memory, this can be a huge help.
+Chunky is designed to run as fast as possible automatically. It can only run as fast as the server that it's running on, so if you want it to go faster you'll need a faster server. Here's a few things you can do to get the most performance out of your chunk generation:
+- Use a fast CPU. This is the most common bottleneck. CPUs with excellent single threaded performance are best, for example the Intel Core i9-10900K, Xeon E-2288G, or AMD Ryzen 9 5950X. Number of threads is also important, as the server can utilize up to about 4 threads per world being generated simultaneously.
+- Check that the world is stored on an SSD. Random read/write speeds are much better on SSDs, which improves throughput.
+- Give the server enough memory. At least 2GB, but 4GB+ is recommended. The server may stall or crash if you don't have enough.
+- Use [Paper](https://papermc.io/downloads) which supports asynchronous chunk generation. [Tuinity](https://github.com/Spottedleaf/Tuinity/actions) should also be considered for its improvements to the lighting engine.
+- Use [Aikar's flags](https://aikar.co/2018/07/02/tuning-the-jvm-g1gc-garbage-collector-flags-for-minecraft/) for your server start script. This helps tune the Java garbage collector, which is responsible for freeing up memory.
 
-#### Does Chunky delete chunks?
+#### How much disk space will the generated world take?
 
-No, it does not. If a chunk is already generated, it will be skipped. Chunks are never deleted.
+As an approximation, it takes about 10GB for a 10k radius square world, 40GB for a 20k radius square world, and so on. In other words, be careful about how large you decide to generate, as the area (and thus the time / disk space required) grows exponentially with the radius.
+
+#### Is it safe to pre-generate over an existing world?
+
+Yes, it's completely safe. Chunks that are missing will be filled in, but no chunks will be deleted.
 
 ## Known errors and warnings
 
