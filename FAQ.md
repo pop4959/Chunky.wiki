@@ -3,7 +3,7 @@
 #### Can I make chunks generate faster?
 
 Chunky is designed to run as fast as possible automatically. It can only run as fast as the server that it's running on, so if you want it to go faster you'll need a faster server. Here's a few things you can do to get the most performance out of your chunk generation:
-- Use a fast CPU. This is the most common bottleneck. CPUs with excellent single threaded performance are best, for example the Intel Core i9-10900K, Xeon E-2288G, or AMD Ryzen 9 5950X. Number of threads is also important, as the server can utilize up to about 4 threads per world being generated simultaneously.
+- Use a fast CPU. This is the most common bottleneck. CPUs with excellent single threaded performance are best, for example the Intel Core i9-10900K or AMD Ryzen 9 5950X. Number of threads is also important, as the server can utilize up to about 4 threads per world being generated simultaneously.
 - Check that the world is stored on an SSD. Random read/write speeds are much better on SSDs, which improves throughput.
 - Give the server enough memory. At least 2GB, but 4GB+ is recommended. The server may stall or crash if you don't have enough.
 - Use [Paper](https://papermc.io/downloads) which supports asynchronous chunk generation. [Tuinity](https://ci.codemc.io/job/Spottedleaf/job/Tuinity/) should also be considered for its improvements to the lighting engine.
