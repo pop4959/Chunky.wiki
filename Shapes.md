@@ -60,7 +60,7 @@ The below examples also use a second radius of 1,000 for the Z direction (`chunk
 | ------------- | ------------- |
 | ![](https://i.imgur.com/VRdD3wF.png) | ![](https://i.imgur.com/CcrV7sP.png) |
 
-### Oval
+### Ellipse
 
 | Top-down View | Isometric View |
 | ------------- | ------------- |
