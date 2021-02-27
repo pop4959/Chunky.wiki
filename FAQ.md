@@ -15,7 +15,7 @@ As an approximation, it takes about 10GB for a 10k radius square world, 40GB for
 
 #### Is it safe to pre-generate over an existing world?
 
-Yes, it should be completely safe. Missing chunks will be filled in, but no chunks are deleted.
+Yes, it should be completely safe. Missing chunks will be filled in, and no existing chunks are deleted.
 
 ## Known errors and warnings
 
