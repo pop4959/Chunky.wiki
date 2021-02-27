@@ -11,11 +11,11 @@ Chunky is designed to run as fast as possible automatically. It can only run as 
 
 #### How much disk space will the generated world take?
 
-As an approximation, it takes about 10GB for a 10k radius square world, 40GB for a 20k radius square world, and so on. In other words, be careful about how large you decide to generate, as the area (and thus the time / disk space required) grows exponentially with the radius.
+As an approximation, it takes about 10GB for a 10k radius square world, 40GB for a 20k radius square world, and so on. In other words, be careful about how large you decide to generate, as the area (and thus the time / disk space required) grows quadratically with the radius.
 
 #### Is it safe to pre-generate over an existing world?
 
-Yes, it's completely safe. Chunks that are missing will be filled in, but no chunks will be deleted.
+Yes, it should be completely safe. Missing chunks will be filled in, but no chunks are deleted.
 
 ## Known errors and warnings
 
