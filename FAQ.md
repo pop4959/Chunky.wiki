@@ -9,10 +9,6 @@ Chunky is designed to run as fast as possible automatically. It can only run as 
 - Use [Paper](https://papermc.io/downloads) which supports asynchronous chunk generation. [Tuinity](https://ci.codemc.io/job/Spottedleaf/job/Tuinity/) should also be considered for its improvements to the lighting engine.
 - Use [Aikar's flags](https://aikar.co/2018/07/02/tuning-the-jvm-g1gc-garbage-collector-flags-for-minecraft/) for your server start script. This helps tune the Java garbage collector, which is responsible for freeing up memory.
 
-#### Can I pre-generate a world using a custom generator mod?
-
-Almost all custom generator mods should work, due to the fact that Chunky does very little outside of simply loading and generating chunks. If there is a problem, it's very likely an issue with the custom generator. Also note that many custom generators are slower than Vanilla and can take much longer to pre-generate.
-
 #### How much disk space will the generated world take?
 
 As an approximation, it takes about 10GB for a 10k radius square world, 40GB for a 20k radius square world, and so on. In other words, be careful about how large you decide to generate, as the area (and thus the time / disk space required) grows quadratically with the radius.
@@ -20,6 +16,10 @@ As an approximation, it takes about 10GB for a 10k radius square world, 40GB for
 #### Is it safe to pre-generate over an existing world?
 
 Yes, it should be completely safe. Missing chunks will be filled in, and no existing chunks are deleted.
+
+#### Can I pre-generate a world using a custom generator mod?
+
+Almost all custom generator mods should work, due to the fact that Chunky does very little outside of simply loading and generating chunks. If there is a problem, it's very likely an issue with the custom generator. Also note that many custom generators are slower than Vanilla and can take much longer to pre-generate.
 
 ## Known errors and warnings
 
