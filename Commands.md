@@ -49,3 +49,6 @@ Toggle displaying update messages
 
 **`chunky quiet <interval>`**
 Set the quiet interval in seconds for update messages
+
+**`chunky trim`**
+Delete chunks outside selection
