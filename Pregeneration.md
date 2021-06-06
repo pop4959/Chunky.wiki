@@ -10,6 +10,7 @@ Before continuing, here are a few things to note:
 * Pre-generation is best done _before_ players join your server. It will complete quicker, and will not impact gameplay.
 * Having mentioned that, we also recommend using Chunky via the server console. The rest of this guide assumes you are running commands from console, but if you are running them in-game you will need to add a slash `/` before the command.
 * Large radius pre-gen can use a lot of disk space. Keep this in mind when selecting a size for your world. A general recommendation is 5k radius (which uses about 3-5gb per world) for smaller servers, and 10k radius (which uses about 10-15gb per world) for larger ones.
+* If you have a map rendering plugin installed (Dynmap, BlueMap, or Pl3xMap) you may wish to disable it while pre-generating, and render the world afterward for best results. See [map rendering](https://github.com/pop4959/Chunky/wiki/Map-rendering) for more information.
 
 ## Selecting and pre-generating a region
 
