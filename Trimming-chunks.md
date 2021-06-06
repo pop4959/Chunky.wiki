@@ -16,9 +16,9 @@ If you use a map rendering plugin, such as Dynmap, you may need to re-render it 
 For example, with Dynmap, you would need to to run the following commands to delete your existing render and then re-render it:
 ```
 dynmap pause all
-dynmap purgemap <world> flat
+dynmap purgeworld <world>
 dynmap pause none
-dynmap fullrender <world>:flat
+dynmap fullrender <world>
 ```
 
 Below is a visual demonstration of trim.
