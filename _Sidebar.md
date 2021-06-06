@@ -1,6 +1,6 @@
 * [Home](https://github.com/pop4959/Chunky/wiki)
 * How To
-  * Pre-generation
+  * Pregeneration
   * World borders
   * Map rendering
     * Dynmap
