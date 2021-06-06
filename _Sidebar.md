@@ -1,4 +1,4 @@
-* Home
+* [Home](https://github.com/pop4959/Chunky/wiki)
 * How To
   * Pre-generate
   * World border
@@ -7,7 +7,7 @@
     * Bluemap
     * Pl3xmap
   * Trim
-* Commands
+* [Commands](https://github.com/pop4959/Chunky/wiki/Commands)
   * Task Management
     * Start
     * Pause
@@ -27,5 +27,5 @@
     * Silent
     * Quiet
     * Trim
-* Configuration
+* [Configuration](https://github.com/pop4959/Chunky/wiki/Configuration)
 * [FAQ](https://github.com/pop4959/Chunky/wiki/FAQ)
