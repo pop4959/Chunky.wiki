@@ -1,12 +1,12 @@
 * Home
 * How To
-  * Pre-generation
-  * Trim
+  * Pre-generate
   * World border
   * Map render
     * Dynmap
     * Bluemap
     * Pl3xmap
+  * Trim
 * Commands
   * Task Management
     * Start
