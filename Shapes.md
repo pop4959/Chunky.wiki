@@ -4,7 +4,7 @@ Not everyone wants to generate their world in a square shape. Fortunately, Chunk
 
 Before continuing, keep in mind that many of these shapes may not be supported by every world border plugin. The [vanilla world border](https://minecraft.gamepedia.com/World_border) only supports a square shaped border in each world. As a result, if you are using any other shape, it is recommended that you use a separate world border plugin, such as:
 - [ChunkyBorder](https://www.spigotmc.org/resources/chunkyborder.84278/) for any shape listed on this page
-- [WorldBorder](https://www.spigotmc.org/resources/worldborder.60905/) for square or circular borders
+- [WorldBorder](https://www.spigotmc.org/resources/worldborder-pures-fork.81706/) for square or circular borders
 
 The command for selecting a shape to generate is `chunky shape <shape>`.
 
