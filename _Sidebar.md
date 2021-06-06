@@ -1,6 +1,6 @@
 * [Home](https://github.com/pop4959/Chunky/wiki)
 * [Installing](https://github.com/pop4959/Chunky/wiki/Installing)
-* How To
+* [How To](https://github.com/pop4959/Chunky/wiki/How-To's)
   * [Pregeneration](https://github.com/pop4959/Chunky/wiki/Pregeneration)
   * [World borders](https://github.com/pop4959/Chunky/wiki/World-borders)
   * [Map rendering](https://github.com/pop4959/Chunky/wiki/Map-rendering)
