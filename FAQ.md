@@ -17,9 +17,9 @@ As an approximation, it takes about 10GB for a 10k radius square world, 40GB for
 
 Yes, it should be completely safe. Missing chunks will be filled in, and no existing chunks are deleted.
 
-#### Can I pre-generate a world using a custom generator mod?
+#### Can I pre-generate a world using a custom generation plugin/mod?
 
-Almost all custom generator mods should work, due to the fact that Chunky does very little outside of simply loading and generating chunks. If there is a problem, it's very likely an issue with the custom generator. Also note that many custom generators are slower than Vanilla and can take much longer to pre-generate.
+Almost all custom generators should work, due to the fact that Chunky does very little outside of simply loading and generating chunks. If there is a problem, it's very likely an issue with the custom generator. Also note that many custom generators are slower than Vanilla and can take much longer to pre-generate.
 
 #### I generated/trimmed chunks but my map doesn't seem to be updated. Help!
 
