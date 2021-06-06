@@ -28,4 +28,4 @@
     * Quiet
     * Trim
 * Configuration
-* FAQ
+* [FAQ](https://github.com/pop4959/Chunky/wiki/FAQ)
