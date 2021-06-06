@@ -1,4 +1,4 @@
-Getting Started
-Commands
-Configuration
-FAQ
+* Getting Started
+* Commands
+* Configuration
+* FAQ
