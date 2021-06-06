@@ -11,6 +11,16 @@ chunky trim world square 0 0 10k
 
 Read the confirmation message carefully before committing to the trim. Double check that the selection is accurate, and make sure you have a backup of your world. After finishing the trim, you must restart your server to ensure that deleted chunks do not remain in memory. Minecraft and plugins may misbehave in unexpected ways when chunks are deleted unless you do this.
 
+If you use a map rendering plugin, such as Dynmap, you may need to re-render it as the plugin will not automatically detect deleted chunks.
+
+For example, with Dynmap, you would need to to run the following commands to delete your existing render and then re-render it:
+```
+dynmap pause all
+dynmap purgemap <world> flat
+dynmap pause none
+dynmap fullrender <world>:flat
+```
+
 Below is a visual demonstration of trim.
 
 | Before Trim   | After Trim    |
