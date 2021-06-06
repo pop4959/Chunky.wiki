@@ -1,12 +1,12 @@
 * [Home](https://github.com/pop4959/Chunky/wiki)
 * How To
-  * Pre-generate
-  * World border
-  * Map render
+  * Pre-generation
+  * World borders
+  * Map rendering
     * Dynmap
     * Bluemap
     * Pl3xmap
-  * Trim
+  * Trimming chunks
 * [Commands](https://github.com/pop4959/Chunky/wiki/Commands)
   * Task Management
     * Start
