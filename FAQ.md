@@ -21,6 +21,10 @@ Yes, it should be completely safe. Missing chunks will be filled in, and no exis
 
 Almost all custom generator mods should work, due to the fact that Chunky does very little outside of simply loading and generating chunks. If there is a problem, it's very likely an issue with the custom generator. Also note that many custom generators are slower than Vanilla and can take much longer to pre-generate.
 
+#### I generated/trimmed chunks but my map doesn't seem to be updated. Help!
+
+Maps rendered by another plugin such as Dynmap, Bluemap, or Pl3xMap will usually not automatically update themselves after you run chunky pre-generation or trim. See [map rendering](https://github.com/pop4959/Chunky/wiki/Map-rendering) and [trimming chunks](https://github.com/pop4959/Chunky/wiki/Trimming-chunks) for help fixing this.
+
 ## Known errors and warnings
 
 #### `Unknown registry key` / `No key position_predicate in MapLike`
