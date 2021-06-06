@@ -116,6 +116,10 @@
 
 `chunky radius 625c` - Sets the radius to 625 chunks (10000 blocks).
 
+`chunky radius +1k` - Expands the current radius by 1000 blocks.
+
+`chunky radius -1k` - Contracts the current radius by 1000 blocks.
+
 ## Selection (Advanced)
 
 ### Worldborder
