@@ -19,7 +19,7 @@
     * [Shape](https://github.com/pop4959/Chunky/wiki/Commands#shape)
     * [Center](https://github.com/pop4959/Chunky/wiki/Commands#center)
     * [Radius](https://github.com/pop4959/Chunky/wiki/Commands#radius)
-  * [Selection (Advanced)](https://github.com/pop4959/Chunky/wiki/Commands#selection-basic)
+  * [Selection (Advanced)](https://github.com/pop4959/Chunky/wiki/Commands#selection-advanced)
     * [Worldborder](https://github.com/pop4959/Chunky/wiki/Commands#worldborder)
     * [Spawn](https://github.com/pop4959/Chunky/wiki/Commands#spawn)
     * [Corners](https://github.com/pop4959/Chunky/wiki/Commands#corners)
