@@ -5,7 +5,7 @@
   * Map rendering
     * [Dynmap](https://github.com/pop4959/Chunky/wiki/Dynmap)
     * [BlueMap](https://github.com/pop4959/Chunky/wiki/BlueMap)
-    * [Pl3xMap](https://github.com/pop4959/Chunky/wiki/P3lxMap)
+    * [Pl3xMap](https://github.com/pop4959/Chunky/wiki/Pl3xMap)
   * [Trimming chunks](https://github.com/pop4959/Chunky/wiki/Trimming-chunks)
 * Commands
   * Task Management
