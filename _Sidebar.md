@@ -30,3 +30,4 @@
     * [Trim](https://github.com/pop4959/Chunky/wiki/Commands#trim)
 * [Configuration](https://github.com/pop4959/Chunky/wiki/Configuration)
 * [FAQ](https://github.com/pop4959/Chunky/wiki/FAQ)
+* [Discord](https://discord.gg/ZwVJukcNQG)
