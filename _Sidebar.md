@@ -8,25 +8,25 @@
     * [BlueMap](https://github.com/pop4959/Chunky/wiki/BlueMap)
     * [Pl3xMap](https://github.com/pop4959/Chunky/wiki/Pl3xMap)
   * [Trimming chunks](https://github.com/pop4959/Chunky/wiki/Trimming-chunks)
-* Commands
-  * Task Management
-    * Start
-    * Pause
-    * Continue
-    * Cancel
-  * Selection (Basic)
-    * World
-    * Shape
-    * Center
-    * Radius
-  * Selection (Advanced)
-    * Worldborder
-    * Spawn
-    * Corners
-    * Pattern
-  * Miscellaneous
-    * Silent
-    * Quiet
-    * Trim
+* [Commands](https://github.com/pop4959/Chunky/wiki/Commands)
+  * [Task Management](https://github.com/pop4959/Chunky/wiki/Commands#task-management)
+    * [Start](https://github.com/pop4959/Chunky/wiki/Commands#start)
+    * [Pause](https://github.com/pop4959/Chunky/wiki/Commands#pause)
+    * [Continue](https://github.com/pop4959/Chunky/wiki/Commands#continue)
+    * [Cancel](https://github.com/pop4959/Chunky/wiki/Commands#cancel)
+  * [Selection (Basic)](https://github.com/pop4959/Chunky/wiki/Commands#selection-basic)
+    * [World](https://github.com/pop4959/Chunky/wiki/Commands#world)
+    * [Shape](https://github.com/pop4959/Chunky/wiki/Commands#shape)
+    * [Center](https://github.com/pop4959/Chunky/wiki/Commands#center)
+    * [Radius](https://github.com/pop4959/Chunky/wiki/Commands#radius)
+  * [Selection (Advanced)](https://github.com/pop4959/Chunky/wiki/Commands#selection-basic)
+    * [Worldborder](https://github.com/pop4959/Chunky/wiki/Commands#worldborder)
+    * [Spawn](https://github.com/pop4959/Chunky/wiki/Commands#spawn)
+    * [Corners](https://github.com/pop4959/Chunky/wiki/Commands#corners)
+    * [Pattern](https://github.com/pop4959/Chunky/wiki/Commands#pattern)
+  * [Miscellaneous](https://github.com/pop4959/Chunky/wiki/Commands#miscellaneous)
+    * [Silent](https://github.com/pop4959/Chunky/wiki/Commands#silent)
+    * [Quiet](https://github.com/pop4959/Chunky/wiki/Commands#quiet)
+    * [Trim](https://github.com/pop4959/Chunky/wiki/Commands#trim)
 * [Configuration](https://github.com/pop4959/Chunky/wiki/Configuration)
 * [FAQ](https://github.com/pop4959/Chunky/wiki/FAQ)
