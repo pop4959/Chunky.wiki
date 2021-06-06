@@ -1,13 +1,13 @@
 * [Home](https://github.com/pop4959/Chunky/wiki)
 * How To
-  * Pregeneration
-  * World borders
+  * [Pregeneration](https://github.com/pop4959/Chunky/wiki/Pregeneration)
+  * [World borders](https://github.com/pop4959/Chunky/wiki/World-borders)
   * Map rendering
-    * Dynmap
-    * Bluemap
-    * Pl3xmap
-  * Trimming chunks
-* [Commands](https://github.com/pop4959/Chunky/wiki/Commands)
+    * [Dynmap](https://github.com/pop4959/Chunky/wiki/Dynmap)
+    * [BlueMap](https://github.com/pop4959/Chunky/wiki/BlueMap)
+    * [Pl3xMap](https://github.com/pop4959/Chunky/wiki/P3lxMap)
+  * [Trimming chunks](https://github.com/pop4959/Chunky/wiki/Trimming-chunks)
+* Commands
   * Task Management
     * Start
     * Pause
