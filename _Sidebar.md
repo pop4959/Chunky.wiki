@@ -1,5 +1,5 @@
 * Getting Started
 * Commands
-  * test
+ * test
 * Configuration
 * FAQ
