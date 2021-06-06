@@ -1,4 +1,5 @@
 * [Home](https://github.com/pop4959/Chunky/wiki)
+* Installing
 * How To
   * [Pregeneration](https://github.com/pop4959/Chunky/wiki/Pregeneration)
   * [World borders](https://github.com/pop4959/Chunky/wiki/World-borders)
