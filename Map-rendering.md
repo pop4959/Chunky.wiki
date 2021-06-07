@@ -30,6 +30,10 @@ chunky radius 10k
 chunkyborder add
 ```
 
+Your world may look something like this when finished:
+
+![](https://i.imgur.com/TAJxc8I.png)
+
 ## BlueMap
 
 ### Rendering
@@ -58,6 +62,10 @@ Assuming you have ChunkyBorder installed, first ensure you have `bluemap` enable
 chunky radius 10k
 chunkyborder add
 ```
+
+Your world may look something like this when finished:
+
+![](https://i.imgur.com/E0HpU8W.png)
 
 ## Pl3xMap
 
@@ -89,3 +97,7 @@ Assuming you have ChunkyBorder installed, first ensure you have `pl3xmap` enable
 chunky radius 10k
 chunkyborder add
 ```
+
+Your world may look something like this when finished:
+
+![](https://i.imgur.com/TpJ2Bsv.png)
