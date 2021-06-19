@@ -8,6 +8,7 @@ Chunky is designed to run as fast as possible automatically. It can only run as 
 - Give the server enough memory. At least 2GB, but 4GB+ is recommended. The server may stall or crash if you don't have enough.
 - Use [Paper](https://papermc.io/downloads) which supports asynchronous chunk generation. [Tuinity](https://ci.codemc.io/job/Spottedleaf/job/Tuinity/) should also be considered for its improvements to the lighting engine.
 - Use [Aikar's flags](https://aikar.co/2018/07/02/tuning-the-jvm-g1gc-garbage-collector-flags-for-minecraft/) for your server start script. This helps tune the Java garbage collector, which is responsible for freeing up memory.
+- If you're using Fabric or Forge, try running [Lithium](https://www.curseforge.com/minecraft/mc-mods/lithium) (general purpose optimisation) and/or [Starlight](https://github.com/Spottedleaf/Starlight) (the lighting engine used by Tuinity mentioned above) on your server.
 
 #### How much disk space will the generated world take?
 
