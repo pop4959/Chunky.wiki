@@ -6,9 +6,9 @@ Chunky is designed to run as fast as possible automatically. It can only run as 
 - Use a fast CPU. This is the most common bottleneck. CPUs with excellent single threaded performance are best, for example the Intel Core i9-10900K or AMD Ryzen 9 5950X. Number of threads is also important, as the server can utilize up to about 4 threads per world being generated simultaneously.
 - Check that the world is stored on an SSD. Random read/write speeds are much better on SSDs, which improves throughput.
 - Give the server enough memory. At least 2GB, but 4GB+ is recommended. The server may stall or crash if you don't have enough.
-- Use [Paper](https://papermc.io/downloads) which supports asynchronous chunk generation. [Tuinity](https://ci.codemc.io/job/Spottedleaf/job/Tuinity/) should also be considered for its improvements to the lighting engine.
-- Use [Aikar's flags](https://aikar.co/2018/07/02/tuning-the-jvm-g1gc-garbage-collector-flags-for-minecraft/) for your server start script. This helps tune the Java garbage collector, which is responsible for freeing up memory.
-- Try running [Lithium](https://www.curseforge.com/minecraft/mc-mods/lithium) (on Fabric) and [Starlight](https://github.com/Spottedleaf/Starlight) (on Fabric or Forge), as these mods generally improve server performance.
+- Use [Paper](https://papermc.io/downloads) which supports asynchronous chunk generation. [Tuinity](https://github.com/Tuinity/Tuinity) ([1.16](https://ci.codemc.io/job/Spottedleaf/job/Tuinity/)/[1.17](https://ci.codemc.io/job/Spottedleaf/job/Tuinity-1.17/)) can also be considered for its vast improvements to the lighting engine (and other areas of the game, though not all specific to world generation).
+- Use [Aikar's flags](https://startmc.sh/) for your server start script. This helps tune the Java garbage collector, which is responsible for freeing up memory.
+- If running on a modded server, try [Lithium](https://www.curseforge.com/minecraft/mc-mods/lithium) (on Fabric) and [Starlight](https://github.com/Tuinity/Starlight/releases) (Fabric / Forge), as these mods generally improve server performance.
 
 #### How much disk space will the generated world take?
 
