@@ -1,6 +1,6 @@
 ## Set-up
 
-Pre-generating chunks using Chunky is very easy. Most servers pre-generate their chunks to avoid unnecessary lag while loading chunks or when rending a map of their world.
+Pre-generating chunks using Chunky is very easy. Most servers pre-generate their chunks to avoid unnecessary lag while loading chunks or when rendering a map of their world.
 
 If you haven't already, be sure to [install](https://github.com/pop4959/Chunky/wiki/Installing) Chunky on your server.
 
