@@ -6,21 +6,21 @@ Chunky is designed to run as fast as possible automatically. It can only run as 
 - Use a fast CPU. This is the most common bottleneck. CPUs with excellent single threaded performance are best, for example the Intel Core i9-10900K or AMD Ryzen 9 5950X. Number of threads is also important, as the server can utilize up to about 4 threads per world being generated simultaneously.
 - Check that the world is stored on an SSD. Random read/write speeds are much better on SSDs, which improves throughput.
 - Give the server enough memory. At least 2GB, but 4GB+ is recommended. The server may stall or crash if you don't have enough.
-- Use [Paper](https://papermc.io/downloads) which supports asynchronous chunk generation. [Tuinity](https://github.com/Tuinity/Tuinity) ([1.16](https://ci.codemc.io/job/Spottedleaf/job/Tuinity/)/[1.17](https://ci.codemc.io/job/Spottedleaf/job/Tuinity-1.17/)) has also been known to have a large impact on world generation performance due to its custom lighting engine.
+- Use [Paper](https://papermc.io/downloads) which supports asynchronous chunk generation and has a custom lighting engine which is known to have a large impact on world generation performance.
 - Use [Aikar's flags](https://startmc.sh/) for your server start script. This helps tune the Java garbage collector, which is responsible for freeing up memory.
-- If running on a modded server, try [Lithium](https://www.curseforge.com/minecraft/mc-mods/lithium) (on Fabric) and [Starlight](https://github.com/Tuinity/Starlight/releases) (Fabric / Forge), as these mods generally improve server performance.
+- If running a Fabric server, try using [Lithium](https://www.curseforge.com/minecraft/mc-mods/lithium) and [Starlight](https://www.curseforge.com/minecraft/mc-mods/starlight) as these mods are known to greatly help server performance.
 
 #### How much disk space will the generated world take?
 
 As an approximation, it takes about 10GB for a 10k radius square world, 40GB for a 20k radius square world, and so on. In other words, be careful about how large you decide to generate, as the area (and thus the time / disk space required) grows quadratically with the radius.
 
-#### Is it safe to pre-generate over a world that already exists / was already pre-generated?
+#### Is it safe to pre-generate over a world that already exists or was already pre-generated?
 
 Yes, it's completely safe. Missing chunks are filled in, and existing chunks will be ignored / skipped.
 
-#### Can I pre-generate a world using a custom generation plugin/mod?
+#### Can I pre-generate a world using custom generation plugins, mods, or data packs?
 
-Almost all custom generators should work, due to the fact that Chunky does very little outside of simply loading and generating chunks. If there is a problem, it's very likely an issue with the custom generator. Also note that many custom generators are slower than Vanilla and can take much longer to pre-generate.
+Almost all custom generators should work, due to the fact that Chunky does very little outside of simply loading and generating chunks. If there is a problem, it's likely an issue with the custom generator. Also note that many custom generators are slower than Vanilla and can take much longer to pre-generate.
 
 #### I generated/trimmed chunks but my map doesn't seem to be updated. Help!
 
