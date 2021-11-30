@@ -1,6 +1,6 @@
-After pre-generating your world, if you use a map rendering plugin such as Dynmap, BlueMap, or Pl3xMap, you will want to do a full render of your world to display new chunks. You may also have a [world border](https://github.com/pop4959/Chunky/wiki/World-borders) which you want displayed as well. Below you can find information on how to render, and set up a visible world border marker for your maps or a visibility limit.
+If you use a map rendering plugin such as Dynmap, BlueMap, or Pl3xMap, you will want to do a full render of your world to display new chunks after pre-generating your worlds. You may also have a [world border](https://github.com/pop4959/Chunky/wiki/World-borders) which you want to display on the map.
 
-If you do not want to set a visibility limit, another option is to generate slightly further than the render distance past your border. For example, if you have a 10k radius world border, with a 10 chunk render distance, you should be able to safely add 200 blocks to your pre-generation radius to have a relatively clean looking map.
+Many servers also like to keep clean edges to their maps. Usually this is done either with a visibility limit, or by pre-generating slightly further than the render distance past your world border. For example, if you have a 10000 block radius world border, and your server has a 10 chunk render distance, you could add 200 blocks for an effective pre-generation radius of 10200.
 
 ## Dynmap
 
@@ -13,7 +13,7 @@ dynmap fullrender <world>
 
 ### Visibility limits
 
-To set a visibility limit for a world centered at 0, 0 with radius 10k, you would use a commands like this:
+To set a visibility limit for a world centered at 0, 0 with radius 10000, you would use a commands like this:
 ```
 dynmap pause all
 dmap worldaddlimit <world> corner1:-10000/-10000 corner2:10000/10000 style:air
@@ -24,10 +24,10 @@ Further documentation can be found in a reddit post [here](https://www.reddit.co
 
 ### World border markers
 
-Assuming you have ChunkyBorder installed, first ensure you have `dynmap` enabled under the enable section of `map-options` in the ChunkyBorder configuration. Then, run the following commands for example to create a world border and marker in the world with a center at 0, 0 and radius 10k:
+Assuming you have ChunkyBorder installed, first ensure you have `dynmap` enabled under the enable section of `map-options` in the ChunkyBorder configuration. Then, run the following commands for example to create a world border and marker in the world with a center at 0, 0 and radius 10000:
 ```
-chunky radius 10k
-chunkyborder add
+chunky radius 10000
+chunky border add
 ```
 
 Your world may look something like this when finished:
@@ -45,7 +45,7 @@ bluemap render <world>
 
 ### Visibility limits
 
-To set a visibility limit for a world centered at 0, 0 with radius 10k, you need to edit BlueMap's `render.conf` file with something like this:
+To set a visibility limit for a world centered at 0, 0 with radius 10000, you need to edit BlueMap's `render.conf` file with something like this:
 ```
 		minX: -10000
 		maxX: 10000
@@ -57,10 +57,10 @@ More information can be found on the [BlueMap Wiki](https://github.com/BlueMap-M
 
 ### World border markers
 
-Assuming you have ChunkyBorder installed, first ensure you have `bluemap` enabled under the enable section of `map-options` in the ChunkyBorder configuration. Then, run the following commands for example to create a world border and marker in the world with a center at 0, 0 and radius 10k:
+Assuming you have ChunkyBorder installed, first ensure you have `bluemap` enabled under the enable section of `map-options` in the ChunkyBorder configuration. Then, run the following commands for example to create a world border and marker in the world with a center at 0, 0 and radius 10000:
 ```
-chunky radius 10k
-chunkyborder add
+chunky radius 10000
+chunky border add
 ```
 
 Your world may look something like this when finished:
@@ -78,7 +78,7 @@ pl3xmap fullrender <world>
 
 ### Visibility limits
 
-To set a visibility limit for a world centered at 0, 0 with radius 10k, you need to edit Pl3xMap's `config.yml` file with something like this:
+To set a visibility limit for a world centered at 0, 0 with radius 10000, you need to edit Pl3xMap's `config.yml` file with something like this:
 ```
       visibility-limits:
       - type: rectangle
@@ -92,10 +92,10 @@ More information can be found in the Github [pull request](https://github.com/pl
 
 ### World border markers
 
-Assuming you have ChunkyBorder installed, first ensure you have `pl3xmap` enabled under the enable section of `map-options` in the ChunkyBorder configuration. Then, run the following commands for example to create a world border and marker in the world with a center at 0, 0 and radius 10k:
+Assuming you have ChunkyBorder installed, first ensure you have `pl3xmap` enabled under the enable section of `map-options` in the ChunkyBorder configuration. Then, run the following commands for example to create a world border and marker in the world with a center at 0, 0 and radius 10000:
 ```
-chunky radius 10k
-chunkyborder add
+chunky radius 10000
+chunky border add
 ```
 
 Your world may look something like this when finished:
