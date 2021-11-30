@@ -1,13 +1,13 @@
-Welcome to the Chunky wiki!
+Chunky pre-generates chunks, quickly, efficiently, and safely.
 
 ![](https://i.imgur.com/YQNQgkC.png)
 
-**[[Installing]]** - Where to download and installation instructions.
+**[[Installing]]** - Official download sources and installation instructions.
 
-**[[How To's]]** - Guides to help you with what you're trying to do.
+**[[How To's]]** - Guides to help you with what you're trying to accomplish.
 
-**[[Commands]]** - Usage and permission information for each command, with examples.
+**[[Commands]]** - Usage and permission information for every command, complete with examples.
 
-**[[Configuration]]** - How to configure the plugin, with comments.
+**[[Configuration]]** - Learn how to configure the plugin, with helpful comments.
 
-**[[FAQ]]** - Answers to common questions, and solutions to various problems.
+**[[FAQ]]** - Find answers to common questions, and known solutions to possible issues.
