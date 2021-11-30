@@ -30,6 +30,8 @@
   * [Miscellaneous](https://github.com/pop4959/Chunky/wiki/Commands#miscellaneous)
     * [Silent](https://github.com/pop4959/Chunky/wiki/Commands#silent)
     * [Quiet](https://github.com/pop4959/Chunky/wiki/Commands#quiet)
+    * [Progress](https://github.com/pop4959/Chunky/wiki/Commands#progress)
+    * [Reload](https://github.com/pop4959/Chunky/wiki/Commands#reload)
     * [Trim](https://github.com/pop4959/Chunky/wiki/Commands#trim)
 * [Configuration](https://github.com/pop4959/Chunky/wiki/Configuration)
 * [FAQ](https://github.com/pop4959/Chunky/wiki/FAQ)
