@@ -21,7 +21,7 @@ ChunkyBorder (CB) is the official addon for setting up custom world borders. It 
 Here's an example setting a world border centered at 0,0 with a radius of 10000 in the overworld:
 ```
 chunky radius 10k
-chunkyborder add
+chunky border add
 ```
 
 Further information on ChunkyBorder can be found on [SpigotMC](https://www.spigotmc.org/resources/chunkyborder.84278/).
