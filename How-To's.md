@@ -1,7 +1,7 @@
-**[[Pregeneration]]** - How to pre-generate chunks in your worlds.
+**[[Pregeneration]]** - Learn how to pre-generate chunks in your worlds.
 
-**[[World-borders]]** - How to set up world borders.
+**[[World borders]]** - Discover options for limiting your world size after pre-generating.
 
-**[[Map-rendering]]** - How to render maps for pre-generated worlds using plugins like Dynmap, Bluemap, or Pl3xmap.
+**[[Map rendering]]** - Create clean map renders for your worlds using plugins like Dynmap, Bluemap, or Pl3xmap.
 
-**[[Trimming chunks]]** - How to trim chunks in your worlds.
+**[[Trimming chunks]]** - Remove unnecessary chunks outside of your world border.
