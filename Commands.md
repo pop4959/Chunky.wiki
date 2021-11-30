@@ -202,6 +202,30 @@
 
 `chunky quiet 0` - An update message is printed for every chunk that generates.
 
+### Progress
+
+**Usage:** `chunky progress`
+
+**Permission:** `chunky.command.progress`
+
+**Description:** Display pre-generation progress in-game for all tasks, as normally shown automatically in the server console.
+
+**Examples:**
+
+`chunky progress` - Shows task progress.
+
+### Reload
+
+**Usage:** `chunky reload`
+
+**Permission:** `chunky.command.reload`
+
+**Description:** Reloads the configuration. This can be useful for changing the language without restarting the server, or manually editing tasks to resume.
+
+**Examples:**
+
+`chunky reload` - Reloads the configuration.
+
 ### Trim
 
 **Usage:** `chunky trim [world] [shape] [<centerX> <centerZ>] [radius] [radius]`
