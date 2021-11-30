@@ -1,39 +1,40 @@
 ## Set-up
 
-Pre-generating chunks using Chunky is very easy. Most servers pre-generate their chunks to avoid unnecessary lag while loading chunks or when rendering a map of their world.
+Pre-generating chunks using Chunky is extremely easy. Most servers pre-generate to avoid unnecessary lag while loading chunks and for creating clean looking map renders of their world.
 
-If you haven't already, be sure to [install](https://github.com/pop4959/Chunky/wiki/Installing) Chunky on your server.
+If you haven't already, be sure to [install](https://github.com/pop4959/Chunky/wiki/Installing) Chunky first.
 
-Start your server, and type `chunky` (or `/chunky` if in-game) to check that it has successfully installed. If you don't see a command menu pop up, then double check that you have followed the instructions and make sure that you have restarted your server.
+Before continuing, there are a few things worth noting:
+* Pre-generation is best done before players join your server. It will usually complete faster, and avoid possible impact on gameplay.
+* The preferred method of using Chunky is through the server console. If you are using Chunky in-game you will need to add a leading slash `/` before each command.
+* Large worlds can use significant disk space. Keep this in mind when pre-generating your world. We usually suggest starting with a radius of 5000 for smaller servers, and 10000 for larger ones. If you change your mind you can safely increase it later.
+* If you have a map rendering plugin installed, such as Dynmap, BlueMap, or Pl3xMap, you may wish to disable it while pre-generating. Rendering the map afterward typically produces best results. See [map rendering](https://github.com/pop4959/Chunky/wiki/Map-rendering) for details.
 
-Before continuing, here are a few things to note:
-* Pre-generation is best done _before_ players join your server. It will complete quicker, and will not impact gameplay.
-* Having mentioned that, we also recommend using Chunky via the server console. The rest of this guide assumes you are running commands from console, but if you are running them in-game you will need to add a slash `/` before the command.
-* Large radius pre-gen can use a lot of disk space. Keep this in mind when selecting a size for your world. A general recommendation is 5k radius (which uses about 3-5gb per world) for smaller servers, and 10k radius (which uses about 10-15gb per world) for larger ones.
-* If you have a map rendering plugin installed (Dynmap, BlueMap, or Pl3xMap) you may wish to disable it while pre-generating, and render the world afterward for best results. See [map rendering](https://github.com/pop4959/Chunky/wiki/Map-rendering) for more information.
+Start your server, and type `chunky` to make sure it installed successfully. If you don't see a help menu pop up, double check that you have followed the installation instructions correctly and try restarting the server.
 
-## Selecting and pre-generating a region
+## Pre-generating
 
-The first thing you'll want to do is select a region which you will be pre-generating. The world, shape, center, and radius are all considered part of the selection. By default, the selection will be a square region in the main server world, centered at 0, 0 with a radius of 500 blocks (total size 1000 x 1000). Using selection commands you can change this to fit your needs.
+Before you start pre-generating, you'll need to select a region that you want to pre-generate. The world, shape, center, and radius are all considered part of your selection. By default, this will be a square region in your main world, centered at 0, 0 with a radius of 500 blocks (or 1000x1000 in size).
 
-Let's just say for example that we just want to generate 5k radius (10000 x 10000 blocks) in our main world. You would need the following commands:
+Here's a simple example where we just want to pre-generate a square region in your main world centered at 0, 0 with a radius of 5000 blocks:
 ```
 chunky radius 5000
 chunky start
 ```
 
-If right after, you decide that you want to generate this same area in the nether, you only need to change the world, then start another task:
+If you also want to generate the same area in the nether, you could do so by simply starting another task in the nether:
 ```
-chunky world world_nether
-chunky start
+chunky start world_nether
 ```
 
-That's pretty much all there is to it. For help with selecting other types of regions, take a look at the [selection commands](https://github.com/pop4959/Chunky/wiki/Commands#selection-basic).
+Yeah, it's actually just that easy. For selecting other types of regions, refer to the full list of [selection commands](https://github.com/pop4959/Chunky/wiki/Commands#selection-basic).
 
 ## Checking progress
 
-When you run `chunky start` you should start receiving update messages in console reporting pre-generation progress. Included information are the number of chunks processed, percent to completion, ETA (estimated time to complete in hours:minutes:seconds), the generation rate in chunks per second (cps), and the current chunk being generated.
+When you run `chunky start` you will start receiving update messages in console that report pre-generation progress. This includes information such as the number of chunks processed, percent to completion, ETA (estimated time remaining in hours:minutes:seconds), the generation rate in chunks per second (cps), and the location of the current chunk being generated.
 
-Pre-generation for larger areas can often take many hours. Glance at the ETA, and ensure that the estimated time it takes to generate the world is reasonable. If it isn't, you might want to restart the task with a smaller radius.
+> Not seeing update messages? These are usually shown in the server console. If you are using a client to pre-generate, you may need to enable the "output log" in your launcher, or use the `chunky progress` command (if available).
 
-If for some reason you need to pause the task, such as to restart your server, you can use the `chunky pause` command. When you're ready to continue, just run `chunky continue`.
+Pre-generation of large selections can often take many hours. Glance at the ETA, and ensure that the estimated time it takes to generate the world is reasonable. Consider restarting the task with a smaller radius if it isn't.
+
+You can pause tasks at any time using the `chunky pause` command. When you're ready to resume, type `chunky continue`.
