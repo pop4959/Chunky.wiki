@@ -8,6 +8,7 @@ Chunky is designed to run as fast as possible automatically. It can only run as 
 - Give the server enough memory. At least 2GB, but 4GB+ is recommended. The server may stall or crash if you don't have enough.
 - Use [Paper](https://papermc.io/downloads) which supports asynchronous chunk generation and has a custom lighting engine which is known to have a large impact on world generation performance.
 - Use [Aikar's flags](https://startmc.sh/) for your server start script. This helps tune the Java garbage collector, which is responsible for freeing up memory.
+- If running a Paper server, consider adjusting the number of worker threads used by world generation. This can be done by adding the `-DPaper.WorkerThreadCount=X` flag to your start script. Do not set X higher than the number of threads available to your server. When you are done pre-generating it is suggested to remove this flag and use the default value for normal gameplay.
 - If running a Fabric server, try using [Lithium](https://www.curseforge.com/minecraft/mc-mods/lithium) and [Starlight](https://www.curseforge.com/minecraft/mc-mods/starlight) as these mods are known to greatly help server performance.
 
 #### How much disk space will the generated world take?
