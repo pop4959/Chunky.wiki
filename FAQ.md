@@ -13,7 +13,7 @@ Chunky is designed to run as fast as possible automatically. It can only run as 
 
 #### How much disk space will the generated world take?
 
-With vanilla world generation in Minecraft 1.18, on average the overworld takes approximately 18 GB disk space for a 10000 radius pre-generation area. Likewise, it would take about 72 GB for a 20000 radius pre-generation area in that same world, since the area is four times greater. In general, you should be mindful that a small increase in radius results in a much larger world as the area grows at a much faster rate relatively. Also keep in mind that the type of world generation matters (for example, the overworld takes a different amount of disk space than the nether and end).
+With vanilla world generation in Minecraft 1.18, on average the overworld takes on average about 18 GB disk space for a 10000 radius pre-generation area. Likewise, it would take about 72 GB for a 20000 radius pre-generation area in that same world, since the area is four times greater. In general, you should be mindful that a small increase in radius results in a much larger world as the area grows at a much faster rate relatively. Also keep in mind that the type of world generation matters (for example, the overworld takes a different amount of disk space than the nether and end).
 
 #### Is it safe to pre-generate over a world that already exists or was already pre-generated?
 
