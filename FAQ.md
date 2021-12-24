@@ -11,9 +11,9 @@ Chunky is designed to run as fast as possible automatically. It can only run as 
 - If running a Paper server, consider adjusting the number of worker threads used by world generation. This can be done by adding the `-DPaper.WorkerThreadCount=X` flag to your start script. Do not set X higher than the number of threads available to your server. When you are done pre-generating it is suggested to remove this flag and use the default value for normal gameplay.
 - If running a Fabric server, try using [Lithium](https://www.curseforge.com/minecraft/mc-mods/lithium) and [Starlight](https://www.curseforge.com/minecraft/mc-mods/starlight) as these mods are known to greatly help server performance.
 
-#### How much disk space will the generated world take?
+#### How much disk space will a fully generated world use?
 
-With vanilla world generation in Minecraft 1.18, on average the overworld takes about 18 GB disk space for a 10000 radius pre-generation area. Likewise, it would take about 72 GB for a 20000 radius pre-generation area in that same world, since the area is four times greater. In general, you should be mindful that a small increase in radius results in a much larger world as the area grows at a much faster rate relatively. Also note that the type of world generation matters (for example, the overworld takes a different amount of disk space than the nether and end).
+You can use a tool like Jacob Bashista's [World Size Calculator](https://onlinemo.de/world) to get a good estimate. In general, be mindful that a small increase in radius results in a much larger world due to the pre-generation area growing non-linearly. The type of world generation being performed (Minecraft version, dimension, whether the terrain is modded, etc) will also factor in.
 
 #### Is it safe to pre-generate over a world that already exists or was already pre-generated?
 
