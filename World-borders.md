@@ -16,7 +16,7 @@ Further documentation of the vanilla world border can be found on the [Minecraft
 
 ## ChunkyBorder
 
-ChunkyBorder (CB) is the official addon for setting up custom world borders. It supports any world shape that Chunky allows in pre-generation. It also supports every major map rendering plugin (Dynmap, BlueMap, Pl3xMap), and has extensive configuration when compared to similar plugins. However unlike the vanilla world border, it is not visible in-game. If players attempt to walk or teleport beyond the border they are teleported back inside.
+ChunkyBorder (CB) is the official addon for setting up custom world borders. It supports any world shape that Chunky allows in pre-generation. It also supports every major map rendering plugin (Dynmap, BlueMap, Squaremap), and has extensive configuration when compared to similar plugins. However unlike the vanilla world border, it is not visible in-game. If players attempt to walk or teleport beyond the border they are teleported back inside.
 
 Here's an example setting a world border centered at 0,0 with a radius of 10000 in the overworld:
 ```
