@@ -2,6 +2,6 @@
 
 **[[World borders]]** - Discover options for limiting your world size after pre-generating.
 
-**[[Map rendering]]** - Create clean map renders for your worlds using plugins like Dynmap, Bluemap, or Pl3xmap.
+**[[Map rendering]]** - Create clean map renders for your worlds using plugins like Dynmap, Bluemap, or Squaremap.
 
 **[[Trimming chunks]]** - Remove unnecessary chunks outside of your world border.
