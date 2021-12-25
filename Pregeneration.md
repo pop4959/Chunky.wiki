@@ -8,7 +8,7 @@ Before continuing, there are a few things worth noting:
 * Pre-generation is best done before players join your server. It will usually complete faster, and avoid possible impact on gameplay.
 * The preferred method of using Chunky is through the server console. If you are using Chunky in-game you will need to add a leading slash `/` before each command.
 * Large worlds can use significant disk space. Keep this in mind when pre-generating your world. We usually suggest starting with a radius of 5000 for smaller servers, and 10000 for larger ones. If you change your mind you can safely increase it later.
-* If you have a map rendering plugin installed, such as Dynmap, BlueMap, or Pl3xMap, you may wish to disable it while pre-generating. Rendering the map afterward typically produces best results. See [map rendering](https://github.com/pop4959/Chunky/wiki/Map-rendering) for details.
+* If you have a map rendering plugin installed, such as Dynmap, BlueMap, or Squaremap, you may wish to disable it while pre-generating. Rendering the map afterward typically produces best results. See [map rendering](https://github.com/pop4959/Chunky/wiki/Map-rendering) for details.
 
 Start your server, and type `chunky` to make sure it installed successfully. If you don't see a help menu pop up, double check that you have followed the installation instructions correctly and try restarting the server.
 
