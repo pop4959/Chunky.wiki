@@ -25,7 +25,7 @@ Almost all custom generators should work, due to the fact that Chunky does very 
 
 #### I generated/trimmed chunks but my map doesn't seem to be updated. Help!
 
-Maps rendered by another plugin such as Dynmap, Bluemap, or Pl3xMap will usually not automatically update themselves after you run chunky pre-generation or trim. See [map rendering](https://github.com/pop4959/Chunky/wiki/Map-rendering) and [trimming chunks](https://github.com/pop4959/Chunky/wiki/Trimming-chunks) for help fixing this.
+Maps rendered by another plugin such as Dynmap, Bluemap, or Squaremap will usually not automatically update themselves after you run chunky pre-generation or trim. See [map rendering](https://github.com/pop4959/Chunky/wiki/Map-rendering) and [trimming chunks](https://github.com/pop4959/Chunky/wiki/Trimming-chunks) for help fixing this.
 
 ## Known errors and warnings
 
