@@ -9,7 +9,7 @@
   * [Map rendering](https://github.com/pop4959/Chunky/wiki/Map-rendering)
     * [Dynmap](https://github.com/pop4959/Chunky/wiki/Map-rendering#dynmap)
     * [BlueMap](https://github.com/pop4959/Chunky/wiki/Map-rendering#bluemap)
-    * [Pl3xMap](https://github.com/pop4959/Chunky/wiki/Map-rendering#pl3xmap)
+    * [Squaremap](https://github.com/pop4959/Chunky/wiki/Map-rendering#squaremap)
   * [Trimming chunks](https://github.com/pop4959/Chunky/wiki/Trimming-chunks)
 * [Commands](https://github.com/pop4959/Chunky/wiki/Commands)
   * [Task Management](https://github.com/pop4959/Chunky/wiki/Commands#task-management)
