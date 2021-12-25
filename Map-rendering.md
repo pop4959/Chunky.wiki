@@ -1,4 +1,4 @@
-If you use a map rendering plugin such as Dynmap, BlueMap, or Pl3xMap, you will want to do a full render of your world to display new chunks after pre-generating your worlds. You may also have a [world border](https://github.com/pop4959/Chunky/wiki/World-borders) which you want to display on the map.
+If you use a map rendering plugin such as Dynmap, BlueMap, or Squaremap, you will want to do a full render of your world to display new chunks after pre-generating your worlds. You may also have a [world border](https://github.com/pop4959/Chunky/wiki/World-borders) which you want to display on the map.
 
 Many servers also like to keep clean edges to their maps. Usually this is done either with a visibility limit, or by pre-generating slightly further than the render distance past your world border. For example, if you have a 10000 block radius world border, and your server has a 10 chunk render distance, you could add 200 blocks for an effective pre-generation radius of 10200.
 
@@ -67,18 +67,18 @@ Your world may look something like this when finished:
 
 ![](https://i.imgur.com/E0HpU8W.png)
 
-## Pl3xMap
+## Squaremap
 
 ### Rendering
 
 To render the map, use the following command:
 ```
-pl3xmap fullrender <world>
+squaremap fullrender <world>
 ```
 
 ### Visibility limits
 
-To set a visibility limit for a world centered at 0, 0 with radius 10000, you need to edit Pl3xMap's `config.yml` file with something like this:
+To set a visibility limit for a world centered at 0, 0 with radius 10000, you need to edit Squaremap's `config.yml` file with something like this:
 ```
       visibility-limits:
       - type: rectangle
@@ -88,11 +88,11 @@ To set a visibility limit for a world centered at 0, 0 with radius 10000, you ne
         max-z: 10000
 ```
 
-More information can be found in the Github [pull request](https://github.com/pl3xgaming/Pl3xMap/pull/41) that added visibility limits to Pl3xMap. Keep in mind that the visibility limit will only affect newly rendered areas, so you may need to re-render your world to apply the limit to an existing world.
+More information can be found in the Github [pull request](https://github.com/pl3xgaming/Pl3xMap/pull/41) that added visibility limits to Squaremap. Keep in mind that the visibility limit will only affect newly rendered areas, so you may need to re-render your world to apply the limit to an existing world.
 
 ### World border markers
 
-Assuming you have ChunkyBorder installed, first ensure you have `pl3xmap` enabled under the enable section of `map-options` in the ChunkyBorder configuration. Then, run the following commands for example to create a world border and marker in the world with a center at 0, 0 and radius 10000:
+Assuming you have ChunkyBorder installed, first ensure you have `squaremap` enabled under the enable section of `map-options` in the ChunkyBorder configuration. Then, run the following commands for example to create a world border and marker in the world with a center at 0, 0 and radius 10000:
 ```
 chunky radius 10000
 chunky border add
