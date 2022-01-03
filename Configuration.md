@@ -6,8 +6,9 @@ version: 1
 # The language to use, with default messages in English if a translation is not yet available.
 # Please help translate Chunky on Crowdin if your preferred language is missing or incomplete.
 # Currently supported: en (English), bg (български), cs (čeština), nl (Nederlands), fr (Français),
-#                      de (Deutsch), no (norsk), pl (Polskie), pt (Português), ru (русский),
-#                      zh_CN (简体中文), es (Español), tr (Türkçe), vi (Tiếng Việt).
+#                      de (Deutsch), it (Italiano), no (norsk), pl (Polskie), pt (Português),
+#                      ru (русский), zh_CN (简体中文), es (Español), tr (Türkçe), uk (український),
+#                      vi (Tiếng Việt).
 language: en
 # Should saved tasks be automatically continued when the server is restarted?
 continue-on-restart: false
