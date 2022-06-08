@@ -11,7 +11,6 @@
 
 * [https://www.spigotmc.org/resources/chunky.81534/](https://www.spigotmc.org/resources/chunky.81534/)
 * [https://forums.papermc.io/threads/chunky.17/](https://forums.papermc.io/threads/chunky.17/)
-* [https://papermc.io/forums/t/1-13-2-1-16-5-chunky-pregenerator/4850](https://papermc.io/forums/t/1-13-2-1-16-5-chunky-pregenerator/4850)
 * [https://dev.bukkit.org/projects/chunky-pregenerator](https://dev.bukkit.org/projects/chunky-pregenerator)
 * [https://ci.codemc.io/view/Author/job/pop4959/job/Chunky/](https://ci.codemc.io/view/Author/job/pop4959/job/Chunky/)
 
