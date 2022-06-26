@@ -22,6 +22,7 @@
 
 **Forge**
 
+* [https://modrinth.com/mod/chunky](https://modrinth.com/mod/chunky)
 * [https://www.curseforge.com/minecraft/mc-mods/chunky-pregenerator-forge](https://www.curseforge.com/minecraft/mc-mods/chunky-pregenerator-forge)
 * [https://ci.codemc.io/view/Author/job/pop4959/job/Chunky/](https://ci.codemc.io/view/Author/job/pop4959/job/Chunky/)
 
