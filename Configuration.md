@@ -5,7 +5,7 @@
 version: 1
 # The language to use, with default messages in English if a translation is not yet available.
 # Please help translate Chunky on Crowdin if your preferred language is missing or incomplete.
-# Currently supported: en (English), bs (bosanski), bg (български), zh_CN (简体中文), hr (Hrvatski),
+# Currently supported: en (English), bs (bosanski), bg (български), zh_CN (简体中文), hr (hrvatski),
 #                      cs (čeština), nl (Nederlands), fr (Français), de (Deutsch), it (Italiano),
 #                      no (norsk), pl (Polskie), pt (Português), pt_BR (Portugues do Brasil), ru (русский),
 #                      sr_CS (srpski), es (Español), tr (Türkçe), uk (український), vi (Tiếng Việt).
