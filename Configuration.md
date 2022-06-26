@@ -8,7 +8,7 @@ version: 1
 # Currently supported: en (English), bs (bosanski), bg (български), zh_CN (简体中文), hr (Hrvatski),
 #                      cs (čeština), nl (Nederlands), fr (Français), de (Deutsch), it (Italiano),
 #                      no (norsk), pl (Polskie), pt (Português), pt_BR (Portugues do Brasil), ru (русский),
-#                      sr_CS (Српски), es (Español), tr (Türkçe), uk (український), vi (Tiếng Việt).
+#                      sr_CS (Srpski), es (Español), tr (Türkçe), uk (український), vi (Tiếng Việt).
 language: en
 # Should saved tasks be automatically continued when the server is restarted?
 continue-on-restart: false
