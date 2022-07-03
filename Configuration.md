@@ -12,6 +12,10 @@ version: 1
 language: en
 # Should saved tasks be automatically continued when the server is restarted?
 continue-on-restart: false
+# Should console update messages be silenced?
+silent: false
+# How often in seconds to print update messages to console.
+update-interval: 1
 # Tasks saved by the plugin.
 # These are not in the config by default, but will appear when a task is saved.
 # Only edit this directly if you understand what you are doing.
