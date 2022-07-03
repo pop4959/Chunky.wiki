@@ -44,6 +44,8 @@ Yeah, it's actually just that easy.
 
 For more advanced usage refer to the full list of [commands](https://github.com/pop4959/Chunky/wiki/Commands).
 
+For questions, visit us in the #chunky channel on our [Discord server](https://discord.gg/ZwVJukcNQG)!
+
 ## Checking progress
 
 When you run `chunky start` you will start receiving update messages in console that report pre-generation progress. This includes information such as the number of chunks processed, percent to completion, ETA (estimated time remaining in hours:minutes:seconds), the generation rate in chunks per second (cps), and the location of the current chunk being generated.
