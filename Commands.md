@@ -56,7 +56,7 @@
 
 `chunky cancel world` - Cancel pre-generation progress only for "world".
 
-## Selection (Basic)
+## Selection
 
 ### World
 
@@ -119,8 +119,6 @@
 `chunky radius +1k` - Expands the current radius by 1000 blocks.
 
 `chunky radius -1k` - Contracts the current radius by 1000 blocks.
-
-## Selection (Advanced)
 
 ### Worldborder
 
