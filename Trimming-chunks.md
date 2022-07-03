@@ -2,7 +2,7 @@ The trim command in Chunky allows you to trim your worlds. This means that any a
 
 **Warning:** Chunks that are deleted **CANNOT** be restored without a backup. Before continuing, you should ensure that you have a full and working backup of your server in case you make a mistake or anything bad happens. Do not ask for support if you've accidentally deleted your world. We will not be able to help you.
 
-To trim, simply select the region you wish to keep using the [selection commands](https://github.com/pop4959/Chunky/wiki/Commands#selection-basic), or run the full [trim command](https://github.com/pop4959/Chunky/wiki/Commands#trim) with all parameters (recommended, since that way you can't forget anything).
+To trim, simply select the region you wish to keep using the [selection commands](https://github.com/pop4959/Chunky/wiki/Commands#selection), or run the full [trim command](https://github.com/pop4959/Chunky/wiki/Commands#trim) with all parameters (recommended, since that way you can't forget anything).
 
 For example, if you want to delete all chunks outside of a square region in "world", centered at 0, 0 with a 10000 block radius, you could use the following command:
 ```
