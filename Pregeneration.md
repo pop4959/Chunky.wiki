@@ -44,7 +44,7 @@ Yeah, it's actually just that easy.
 
 For more advanced usage refer to the full list of [commands](https://github.com/pop4959/Chunky/wiki/Commands).
 
-For questions, visit us in the #chunky channel on our [Discord server](https://discord.gg/ZwVJukcNQG)!
+For questions, visit us in the #chunky channel on our [Discord server](https://discord.gg/ZwVJukcNQG).
 
 ## Checking progress
 
