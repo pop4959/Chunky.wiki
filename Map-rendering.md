@@ -1,6 +1,6 @@
 If you use a map rendering plugin such as Dynmap, BlueMap, or Squaremap, you will want to do a full render of your world to display new chunks after pre-generating your worlds. You may also have a [world border](https://github.com/pop4959/Chunky/wiki/World-borders) which you want to display on the map.
 
-Many servers also like to keep clean edges to their maps. Usually this is done either with a visibility limit, or by pre-generating slightly further than the render distance past your world border. For example, if you have a 10000 block radius world border, and your server has a 10 chunk render distance, you could add 200 blocks for an effective pre-generation radius of 10200.
+Many servers also like to keep clean edges to their maps. Usually this is done either with a visibility limit, or by pre-generating slightly further than the render distance past your world border. For example, if you have a 10000 block radius world border, and your server has a 10 chunk render distance, you can add 200 blocks for an effective pre-generation radius of 10200.
 
 ## Dynmap
 
