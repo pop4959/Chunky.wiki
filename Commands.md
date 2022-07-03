@@ -6,7 +6,7 @@
 
 **Permission:** `chunky.command.start`
 
-**Description:** Start a new chunk generation task. This can be from either a prior selection, or specified directly in the command itself.
+**Description:** Start a new chunk generation task, using your existing selection or defined in the command itself.
 
 **Examples:**
 
@@ -48,7 +48,7 @@
 
 **Permission:** `chunky.command.cancel`
 
-**Description:** Stop and delete current or saved tasks. These tasks cannot be resumed via the continue command. Keep in mind that even though the task is cancelled, and chunks that have already been generated are not deleted. See the trim command for deleting chunks.
+**Description:** Stop and delete current or saved tasks. These tasks cannot be resumed via the continue command. Keep in mind that even though the task is cancelled, chunks that have already been generated are not deleted. For chunk deletion see the trim command.
 
 **Examples:**
 
@@ -64,7 +64,7 @@
 
 **Permission:** `chunky.command.world`
 
-**Description:** Set the world target.
+**Description:** Sets the target world.
 
 **Examples:**
 
@@ -104,7 +104,7 @@
 
 **Permission:** `chunky.command.radius`
 
-**Description:** Set the radius (or radii). The second radius is only used when selecting a rectangle or ellipse shape.
+**Description:** Set the radius (or radii). The second radius is only used when also selecting a rectangle or ellipse shape.
 
 **Examples:**
 
@@ -126,11 +126,11 @@
 
 **Permission:** `chunky.command.worldborder`
 
-**Description:** Set the center and radius to that used by the world border in the currently selected world. If the WorldBorder plugin is installed and a border exists, this will import that world border. Otherwise, the vanilla world border is used.
+**Description:** Set the center and radius to that used by the world border in the currently selected world. Normally, the [vanilla world border](https://minecraft.fandom.com/wiki/Commands/worldborder) is used. However, if the WorldBorder plugin is installed and a border exists, this will import that world border instead.
 
 **Examples:**
 
-`chunky worldborder` - Sets the center and radius to match the currently used world border.
+`chunky worldborder` - Sets the center and radius to match the currently active world border.
 
 ### Spawn
 
@@ -138,7 +138,7 @@
 
 **Permission:** `chunky.command.spawn`
 
-**Description:** Set the center to the default vanilla spawn point in the currently selected world. Note that this location can be moved with the [setworldspawn](https://minecraft.fandom.com/wiki/Commands/setworldspawn) command. Usually this is somewhere within a few hundred blocks of 0, 0 (which is the default world border center).
+**Description:** Set the center to the default vanilla spawn point in the currently selected world. Note that this location can be moved with the [setworldspawn](https://minecraft.fandom.com/wiki/Commands/setworldspawn) command. Usually this is somewhere within a few hundred blocks of 0, 0 (which is also the default world border center).
 
 **Examples:**
 
