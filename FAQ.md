@@ -41,28 +41,26 @@ Maps rendered by another plugin or mod such as Dynmap, Bluemap, or Squaremap wil
 
 A common pitfall with trim is that it cannot delete chunks that are currently being loaded by the server. This includes chunks that players have loaded or recently loaded in-game, the spawn region, or any force loaded chunks. This is because loaded chunks will be re-saved to disk when the server shuts down. Usually if you make sure chunks aren't loaded and try again it will work.
 
-## Known errors and warnings
+## Known errors
 
-#### `Unknown registry key` / `No key position_predicate in MapLike`
+#### `Unknown registry key`
+#### `No key position_predicate in MapLike`
 
-These are mostly harmless errors that can occur during chunk generation, which you can ignore. However, some of them may also be fixed by updating your server.
+These errors occur most frequently when you are upgrading a map from an older version of Minecraft, and are usually harmless.
 
 #### `java.lang.IllegalStateException: Asynchronous ChunkMapDistance::addPriorityTicket!`
-
-Only known to occur on very outdated builds of Paper 1.15. If you see this, you must update your server.
-
 #### `java.lang.IllegalStateException: Cannot add a chunk to a region which already has the chunk!`
 
-This error has been known to occur on Purpur servers. If you are using Tuinity or Purpur, be sure to update to the latest version, and if you are still getting the error, then report it to their respective issue trackers.
+These errors have been known to occur on outdated servers. If you see this, make sure your server software is up-to-date.
 
 #### `java.lang.OutOfMemoryError: GC overhead limit exceeded`
 
-There are two main reasons why you could be getting this error. One is if you are not allocating enough memory to the server, in which case you just need to increase the amount. The other is if java memory garbage collection is not able to keep up with the rate that chunks are generating. You can usually tell if this is happening by looking at your server's timings report. If this is the case, you should try to use Aikar's flags (mentioned above) if you aren't already.
+Consider increasing the amount of memory you give your server. Also see "Why is Chunky using all of my RAM?" above.
 
 #### `100% CPU usage detected. Mostly caused by server crash. Restarting Gameserver. (SIGTERM)`
 
-Some hosts will automatically kill servers that are utilizing too much CPU. This is a problem with the host, as high CPU usage during chunk generation is normal. The only solution to this problem is politely asking your host to remove the limitation, or switch to a better host.
+Some Minecraft server hosts will automatically kill servers with higher than normal CPU usage. This is a given for pre-generation, as higher CPU usage is expected. The only solution is to politely ask your host to remove the restriction, or switch to a better host.
 
 #### `Nag author: 'pop4959' of 'Chunky'`
 
-This warning will show up if the generation task is not able to shut down and save quickly enough when the server is abruptly stopped. It is more likely to occur on low end systems, and the only solution is to pause your tasks with `chunky pause` and wait for them to stop fully before shutting down your server.
+The server will show this warning if tasks aren't shut down quickly enough when the server is stopped. Usually this happens because the chunks that started generating before you stopped the server have not finished yet. This is not a bug, as the server will still have to wait until all chunks are done before shutting down. If you still wish to avoid this, run `chunky pause` and wait for the task to complete before shutting down your server.
