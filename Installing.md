@@ -1,9 +1,10 @@
 ## Installation
 
-1. Download an appropriate version of Chunky for the platform you're using from one of the links below. If using Fabric, you will also need to download [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api).
-2. Place the required jar files in the correct folder. This would be the `plugins` folder for Bukkit, or `mods` for Fabric, Forge, and Sponge.
-3. Restart the server.
-4. That's it! Take a look at [pre-generation](https://github.com/pop4959/Chunky/wiki/Pregeneration) to get started.
+1. Download an appropriate version of Chunky for the platform you're using from one of the links below.
+2. If you are using the Fabric version, you will also need to download [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api).
+3. Place the files in the correct folder. This would be the `plugins` folder for Bukkit, or `mods` for Fabric, Forge, and Sponge.
+4. Restart the server.
+5. That's it! Take a look at [pre-generation](https://github.com/pop4959/Chunky/wiki/Pregeneration) to get started using Chunky.
 
 ## Official download sources
 
