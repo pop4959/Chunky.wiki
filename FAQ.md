@@ -17,6 +17,10 @@ Chunky is designed to generate chunks on the server as fast as it can by default
 
 Yes, and it's completely safe. Chunky will skip chunks that already exist, and generate any missing ones.
 
+#### Will Chunky continue to generate chunks after the server is restarted?
+
+Not by default, but you can toggle the `continue-on-restart` option in the configuration to enable this feature. You may also have to reload the configuration in-game if you change this while the server is running for it to take effect. Active tasks can be saved manually by running the pause command, and are also automatically saved when the server shuts down normally.
+
 #### Why is Chunky using all of my RAM?
 
 In most cases it isn't actually Chunky that is using all of your server memory. The chunk pre-generation process itself is very memory intensive as the server will rapidly load and unload chunks. This is fully expected, and is normally not a problem. If your server is crashing, consider increasing the amount of RAM allocated to the server, or reduce it if it's possible you may be over-allocating. Aikar's flags are also recommended which will pre-allocate the memory for you.
