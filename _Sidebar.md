@@ -34,5 +34,6 @@
     * [Reload](https://github.com/pop4959/Chunky/wiki/Commands#reload)
     * [Trim](https://github.com/pop4959/Chunky/wiki/Commands#trim)
 * [Configuration](https://github.com/pop4959/Chunky/wiki/Configuration)
+* [Tasks](https://github.com/pop4959/Chunky/wiki/Tasks)
 * [FAQ](https://github.com/pop4959/Chunky/wiki/FAQ)
 * [Discord](https://discord.gg/ZwVJukcNQG)
