@@ -232,11 +232,13 @@
 
 **Permission:** `chunky.command.reload`
 
-**Description:** Reloads the configuration. This can be useful for changing the language without restarting the server, or manually editing tasks to resume.
+**Description:** Reload the configuration or tasks.
 
 **Examples:**
 
 `chunky reload` - Reloads the configuration.
+
+`chunky reload tasks` - Reloads all tasks.
 
 ### Trim
 
