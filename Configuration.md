@@ -14,7 +14,8 @@ language: en
 # Should saved tasks be automatically continued when the server is restarted?
 continue-on-restart: false
 # Force existing chunks to load even if Minecraft considers them fully generated, instead of skipping them.
-# The main purpose of this is to allow loading worlds with broken metadata (e.g. earth worlds and others created or modified via third party tools).
+# The main purpose of this is to allow loading worlds with broken metadata (e.g. earth worlds and others
+# created or modified via third party tools).
 force-load-existing-chunks: false
 # Should console update messages be silenced?
 silent: false
