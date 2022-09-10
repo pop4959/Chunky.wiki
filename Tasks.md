@@ -26,4 +26,4 @@ chunks=2203
 time=28108
 ```
 
-**Note**: When editing these files while the server is running, it will be necessary to run the `chunky reload tasks` command to reload the modified data. All tasks should be paused before editing or reloading.
+**Note**: When editing these files while the server is running, it will be necessary to run the `chunky reload tasks` command to reload the modified data. All tasks should be paused before editing or reloading to avoid changes being overwritten.
