@@ -26,6 +26,7 @@
     * [Spawn](https://github.com/pop4959/Chunky/wiki/Commands#spawn)
     * [Corners](https://github.com/pop4959/Chunky/wiki/Commands#corners)
     * [Pattern](https://github.com/pop4959/Chunky/wiki/Commands#pattern)
+    * [Selection](https://github.com/pop4959/Chunky/wiki/Commands#selection)
   * [Miscellaneous](https://github.com/pop4959/Chunky/wiki/Commands#miscellaneous)
     * [Silent](https://github.com/pop4959/Chunky/wiki/Commands#silent)
     * [Quiet](https://github.com/pop4959/Chunky/wiki/Commands#quiet)
