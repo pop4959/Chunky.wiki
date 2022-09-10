@@ -60,13 +60,15 @@
 
 ### World
 
-**Usage:** `chunky world <world>`
+**Usage:** `chunky world [world]`
 
 **Permission:** `chunky.command.world`
 
 **Description:** Sets the target world.
 
 **Examples:**
+
+`chunky world` - Selects the player's current world.
 
 `chunky world world` - Selects the world named "world".
 
