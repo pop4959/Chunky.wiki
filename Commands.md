@@ -174,6 +174,18 @@
 
 `chunky pattern loop` - Sets the pattern to loop. Chunks generate across from one side of the region to the other.
 
+### Selection
+
+**Usage:** `chunky selection`
+
+**Permission:** `chunky.command.selection`
+
+**Description:** Display the current selection.
+
+**Examples:**
+
+`chunky selection` - Shows current selection.
+
 ## Miscellaneous
 
 ### Silent
