@@ -36,4 +36,5 @@
 * [Configuration](https://github.com/pop4959/Chunky/wiki/Configuration)
 * [Tasks](https://github.com/pop4959/Chunky/wiki/Tasks)
 * [FAQ](https://github.com/pop4959/Chunky/wiki/FAQ)
+* [Developer API](https://github.com/pop4959/Chunky/wiki/Developer-API)
 * [Discord](https://discord.gg/ZwVJukcNQG)
