@@ -3,7 +3,7 @@
 #### Can I pre-generate chunks faster?
 
 Chunky is designed to generate chunks on the server as fast as it can by default. The limitation is usually on the server itself, so if you want to speed things up you will need to optimize your server. Here are a few things which can help:
-- Use a faster CPU. This is probably the most common bottleneck. CPUs with excellent single threaded performance tend to work best. For example, the Intel Core i9-12900K or AMD Ryzen 9 5950X would both be solid options.
+- Use a faster CPU. This is probably the most common bottleneck. CPUs with excellent single threaded performance tend to work best. For example, the Intel Core i9-13900K or AMD Ryzen 9 7950X would both be solid options.
 - Check that the number of threads available to your server is sufficient. This is particularly relevant for servers using Minecraft hosting plans or a VPS. Minecraft will make use of multiple threads for world generation, and not having enough can cause severe slowdowns even if you use the best CPU possible.
 - Store the server and world on an SSD. Traditional spinning hard drives (HDDs) usually cannot keep up with world generation.
 - Make sure to allocate enough RAM. At least 4GB is recommended. Not only can this slow down generation, but the server may eventually crash if you don't have enough.
