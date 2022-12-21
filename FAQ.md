@@ -27,7 +27,7 @@ In most cases it isn't actually Chunky that is using all of your server memory. 
 
 #### How much disk space will my world use?
 
-You can use a tool like Jacob Bashista's [World Size Calculator](https://onlinemo.de/world) to get a rough estimation for default world generation. In general, note that world size is not linear, so each small increase in radius results in a much larger overall world. The type of world generation being performed is also a factor. For example, the Minecraft version, dimension, actively used mods, etc.
+You can use a tool like tgb's [World Size Calculator](https://onlinemo.de/world) to get a rough estimation for default world generation. In general, note that world size is not linear, so each small increase in radius results in a much larger overall world. The type of world generation being performed is also a factor. For example, the Minecraft version, dimension, actively used mods, etc.
 
 #### Can I pre-generate a world using plugins, mods, and data packs?
 
