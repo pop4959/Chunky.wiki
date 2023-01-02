@@ -6,7 +6,7 @@ If you haven't already, [install](https://github.com/pop4959/Chunky/wiki/Install
 
 A few notes before continuing:
 * Try to pre-generate before players join your server. Not only is it usually faster, but you avoid any possible gameplay impact.
-* Be mindful that larger worlds tend to use a significant amount of disk space and take a very long time to generate. If in doubt start with a smaller radius like 5000 first and increase it later if you need to. You can also use a tool like Jacob Bashista's [World Size Calculator](https://onlinemo.de/world) to get a rough estimation of world size.
+* Be mindful that larger worlds tend to use a significant amount of disk space and take a very long time to generate. If in doubt start with a smaller radius like 5000 first and increase it later if you need to. You can also use a tool like tgb's [World Size Calculator](https://onlinemo.de/world) to get a rough estimation of world size.
 * Chunky commands are usually run through the server console. If you don't have access to the console or you are using Chunky in-game, don't forget to add a leading slash `/` before each command.
 * If you have a map plugin installed, you may want to disable it temporarily while pre-generating. This will usually make the process faster and produce better looking maps. See [map rendering](https://github.com/pop4959/Chunky/wiki/Map-rendering) for more details.
 
