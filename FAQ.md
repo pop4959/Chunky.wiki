@@ -1,17 +1,18 @@
 ## Frequently Asked Questions
 
-#### Can I pre-generate chunks faster?
+#### How can I pre-generate faster?
+<img align="right" width="20%" height="20%" src="https://user-images.githubusercontent.com/17698576/218288047-0b402f4c-2d13-4ec0-935f-f7ee33f3362a.png">
 
-Chunky is designed to generate chunks on the server as fast as it can by default. The limitation is usually on the server itself, so if you want to speed things up you will need to optimize your server. Here are a few things which can help:
-- Use a faster CPU. This is probably the most common bottleneck. CPUs with excellent single threaded performance tend to work best. For example, the Intel Core i9-13900K or AMD Ryzen 9 7950X would both be solid options.
-- Check that the number of threads available to your server is sufficient. This is particularly relevant for servers using Minecraft hosting plans or a VPS. Minecraft will make use of multiple threads for world generation, and not having enough can cause severe slowdowns even if you use the best CPU possible.
-- Store the server and world on an SSD. Traditional spinning hard drives (HDDs) usually cannot keep up with world generation.
-- Make sure to allocate enough RAM. At least 4GB is recommended. Not only can this slow down generation, but the server may eventually crash if you don't have enough.
-- Use [Paper](https://papermc.io/downloads) which boasts asynchronous chunk generation and a custom lighting engine, both of which can have a large positive impact on chunk generation speed.
-- Use [Aikar's flags](https://docs.papermc.io/paper/aikars-flags) for your server's [start script](https://startmc.sh/). These flags help tune the Java garbage collector, which is responsible for freeing up memory on the server as chunks are generating. In some situations this can slightly improve chunk generation speed.
-- If using Paper, consider adjusting the number of worker threads used by world generation. This can be done by adding the `-DPaper.WorkerThreadCount=X` flag to your start script. You should not set X higher than the number of threads available to your server. It is recommended to remove this flag when you are done generating.
-- If running a Fabric server, try using [Lithium](https://www.curseforge.com/minecraft/mc-mods/lithium) for a general boost to performance.
-- If using a map rendering plugin or mod such as Dynmap, BlueMap, or Squaremap, temporarily disable or remove it while pre-generating. This will generally speed things up, and doing your render afterward tends to produce best results.
+Chunky is designed to run as fast as possible by default. That said, your server hardware and configuration will have a huge impact on chunk generation performance. You'll need to optimize if you want to speed things up. Here are some tips to start:
+- Use a faster CPU. High single threaded performance is important. For example, the Intel Core i9-13900K and AMD Ryzen 9 7950X are both excellent options. Obviously, a faster CPU will generally generate chunks faster.
+- In addition to having a fast CPU, make sure you have enough threads for your server. If not you will be bottlenecked since Modern versions of Minecraft will use many threads for generation. With a host or VPS, these may be called logical cores, virtual CPUs (vCPUs), or similar in your plan.
+- Run the server and world from an SSD. Most HDDs, especially old ones, will not be able to keep up with chunk generation and saving.
+- Allocate enough memory. At least 4GB RAM is recommended. Not having enough may slow chunk generation or even crash your server.
+- Use [Aikar's flags](https://docs.papermc.io/paper/aikars-flags) for your server's [start script](https://startmc.sh/). These help tune the Java garbage collector, which is important since constantly loading, generating, and unloading chunks on your server will aggressively cycle through memory.
+- Consider using [Paper](https://papermc.io/downloads) which supports async chunks, a custom lighting engine, and numerous other improvements which greatly improve chunk generation performance.
+- If using Paper, adjust the number of worker threads used by world generation. This is especially helpful for servers with a low number of available threads. This can be done by adding the `-DPaper.WorkerThreadCount=X` flag to your start script, where X is the number of threads you have. Remove the flag when you are done generating chunks. Alternatively, this can also be set in `config/paper-global.yml` via the `worker-threads` setting. Set it back to its default when done.
+- If using Fabric, try using [Lithium](https://www.curseforge.com/minecraft/mc-mods/lithium) for better performance.
+- If using a map plugin or mod such as Dynmap, BlueMap, or Squaremap, try temporarily removing or disabling it during generation. Running them simultaneously will usually cause performance to drop, and running your render afterward tends to produce better results.
 
 #### Can I pre-generate a world that already exists?
 
