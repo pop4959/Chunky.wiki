@@ -47,27 +47,3 @@ Maps rendered by another plugin or mod such as Dynmap, Bluemap, or Squaremap wil
 #### Trim isn't working.
 
 A common pitfall with trim is that it cannot delete chunks that are currently being loaded by the server. This includes chunks that players have loaded or recently loaded in-game, the spawn region, or any force loaded chunks. This is because loaded chunks will be re-saved to disk when the server shuts down. Usually if you make sure chunks aren't loaded and try again it will work.
-
-## Known errors
-
-#### `Unknown registry key`
-#### `No key position_predicate in MapLike`
-
-These errors occur most frequently when you are upgrading a map from an older version of Minecraft, and are usually harmless.
-
-#### `java.lang.IllegalStateException: Asynchronous ChunkMapDistance::addPriorityTicket!`
-#### `java.lang.IllegalStateException: Cannot add a chunk to a region which already has the chunk!`
-
-These errors have been known to occur on outdated servers. If you see this, make sure your server software is up-to-date.
-
-#### `java.lang.OutOfMemoryError: GC overhead limit exceeded`
-
-Consider increasing the amount of memory you give your server. Also see "Why is Chunky using all of my RAM?" above.
-
-#### `100% CPU usage detected. Mostly caused by server crash. Restarting Gameserver. (SIGTERM)`
-
-Some Minecraft server hosts will automatically kill servers with higher than normal CPU usage. This is a given for pre-generation, as higher CPU usage is expected. The only solution is to politely ask your host to remove the restriction, or switch to a better host.
-
-#### `Nag author: 'pop4959' of 'Chunky'`
-
-The server will show this warning if tasks aren't shut down quickly enough when the server is stopped. Usually this happens because the chunks that started generating before you stopped the server have not finished yet. This is not a bug, as the server will still have to wait until all chunks are done before shutting down. If you still wish to avoid this, run `chunky pause` and wait for the task to complete before shutting down your server.
