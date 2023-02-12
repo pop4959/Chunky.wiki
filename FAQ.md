@@ -13,7 +13,7 @@ Chunky is designed to run as fast as possible by default. That said, your server
 - Use [Aikar's flags](https://docs.papermc.io/paper/aikars-flags) for your server's [start script](https://startmc.sh/). These help tune the Java garbage collector, which is important since constantly loading, generating, and unloading chunks on your server will aggressively cycle through memory.
 - Consider using [Paper](https://papermc.io/downloads) which supports async chunks, a custom lighting engine, and numerous other improvements which greatly improve chunk generation performance.
 - If using Paper, adjust the number of worker threads used by world generation. This is especially helpful for servers with a low number of available threads. This can be done by adding the `-DPaper.WorkerThreadCount=X` flag to your start script, where X is the number of threads you have. Remove the flag when you are done generating chunks. Alternatively, this can also be set in `config/paper-global.yml` via the `worker-threads` setting. Set it back to its default when done.
-- If using Fabric, try using [Lithium](https://www.curseforge.com/minecraft/mc-mods/lithium) for better performance.
+- If using Fabric, try using [Lithium](https://www.curseforge.com/minecraft/mc-mods/lithium) for the general improvements to server performance it provides.
 - If using a map plugin or mod such as Dynmap, BlueMap, or Squaremap, try temporarily removing or disabling it during generation. Running them simultaneously will usually cause performance to drop, and running your render afterward tends to produce better results.
 
 #### Can I pre-generate a world that already exists?
