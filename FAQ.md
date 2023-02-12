@@ -2,7 +2,7 @@
 
 #### How can I pre-generate faster?
 
-Chunky is designed to run as fast as possible by default. That said, your server hardware and configuration will have a huge impact on chunk generation performance. You'll need to optimize if you want to speed things up. Here are some tips to start:
+Chunky is designed to run as fast as possible by default. That said, your server hardware and configuration will have a huge impact on chunk generation performance. You'll want to optimize if you want to speed things up. Here are some tips:
 
 <img align="right" width="20%" height="20%" src="https://user-images.githubusercontent.com/17698576/218288047-0b402f4c-2d13-4ec0-935f-f7ee33f3362a.png">
 
