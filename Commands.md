@@ -242,11 +242,11 @@
 
 ### Trim
 
-**Usage:** `chunky trim [world] [shape] [<centerX> <centerZ>] [radius] [radius]`
+**Usage:** `chunky trim [world] [shape] [<centerX> <centerZ>] [radius] [radius] [outside|inside] [inhabited]`
 
 **Permission:** `chunky.command.trim`
 
-**Description:** Delete chunks outside the selection. This is effectively the opposite of the start command (which generates chunks inside the selection). Useful if you make a mistake and generate too much, or need to remove excess chunks outside of the world border. Keep in mind that deleted chunks cannot be restored without a backup, so exercise extreme caution and make backups before running this. The server must also be restarted after running trim to ensure that deleted chunks are not kept in memory. See [trimming chunks](https://github.com/pop4959/Chunky/wiki/Trimming-chunks) for more details.
+**Description:** Delete chunks outside the selection. This is effectively the opposite of the start command (which generates chunks inside the selection). Useful if you make a mistake and generate too much, or need to remove excess chunks outside of the world border. The last two arguments can also be specified to instead trim inside the selection, or only trim chunks with an inhabited time less than or equal to a given value. Keep in mind that deleted chunks cannot be restored without a backup, so exercise extreme caution and make backups before running this. The server must also be restarted after running trim to ensure that deleted chunks are not kept in memory. See [trimming chunks](https://github.com/pop4959/Chunky/wiki/Trimming-chunks) for more details.
 
 **Examples:**
 
