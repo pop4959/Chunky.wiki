@@ -5,7 +5,7 @@ Chunky provides a basic API for developers to manage generation tasks.
 ### Setting up dependencies
 Examples are provided below for declaring a dependency using either Gradle or Maven build tools.
 
-#### Gradle
+#### Gradle (Kotlin DSL)
 ```kt
 repositories {
     maven("https://repo.codemc.io/repository/maven-public/")
