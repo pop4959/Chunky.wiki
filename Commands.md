@@ -10,7 +10,7 @@
 
 **Examples:**
 
-`chunky start` - Starts pre-generation for the currently selected world, shape, center, and radius. Note: Unless changed, the default selection is typically a square region in the overworld, centered at 0, 0 with radius 500 (1000 x 1000).
+`chunky start` - Starts pre-generation for the currently selected world, shape, center, and radius in blocks. Note: Unless changed, the default selection is typically a square region in the overworld, centered at 0, 0 with radius 500 (1000 x 1000 blocks).
 
 `chunky start world circle 0 0 1000` - Starts pre-generation of a circular region in "world", centered at 0, 0 with radius 1000.
 
@@ -106,7 +106,7 @@
 
 **Permission:** `chunky.command.radius`
 
-**Description:** Set the radius (or radii). The second radius is only used when also selecting a rectangle or ellipse shape.
+**Description:** Set the radius (or radii) in blocks. The second radius is only used when also selecting a rectangle or ellipse shape.
 
 **Examples:**
 
