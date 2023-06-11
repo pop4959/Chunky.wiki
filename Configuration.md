@@ -7,7 +7,7 @@ version: 2
 # Please help translate Chunky on Crowdin if your preferred language is missing or incomplete.
 # Currently supported: en (English), bs (bosanski), bg (български), zh_CN (简体中文), zh_TW (繁体中文),
 #                      hr (hrvatski), cs (čeština), nl (Nederlands), fr (Français), de (Deutsch),
-#                      he (עִברִית), hi (हिन्दी), it (Italiano), no (norsk), pl (Polskie),
+#                      he (עִברִית), hi (हिन्दी), it (Italiano), ko (한글), no (norsk), pl (Polskie),
 #                      pt (Português), pt_BR (Português Brasileiro), ru (русский), sr_CS (srpski), es (Español),
 #                      tr (Türkçe), uk (українська), vi (Tiếng Việt).
 language: en
