@@ -21,6 +21,11 @@ dynmap pause none
 dynmap fullrender <world>
 ```
 
+For BlueMap, this would simply be:
+```
+bluemap purge <map>
+```
+
 A visualization of trim can be seen below:
 
 | Before Trim   | After Trim    |
