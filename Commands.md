@@ -124,7 +124,7 @@
 
 ### Worldborder
 
-**Usage:** `chunky worldborder`
+**Usage:** `chunky worldborder [world]`
 
 **Permission:** `chunky.command.worldborder`
 
