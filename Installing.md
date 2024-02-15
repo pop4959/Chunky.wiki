@@ -10,6 +10,7 @@
 
 **Bukkit**
 
+* [https://modrinth.com/mod/chunky](https://modrinth.com/mod/chunky)
 * [https://www.spigotmc.org/resources/chunky.81534/](https://www.spigotmc.org/resources/chunky.81534/)
 * [https://hangar.papermc.io/pop4959/Chunky](https://hangar.papermc.io/pop4959/Chunky)
 * [https://dev.bukkit.org/projects/chunky-pregenerator](https://dev.bukkit.org/projects/chunky-pregenerator)
