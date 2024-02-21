@@ -134,6 +134,8 @@
 
 `chunky worldborder` - Sets the center and radius to match the currently active world border.
 
+`chunky worldborder world` (**Chunky 1.3.136 or later**) - Sets the center and radius to match the world border in the world named "world".
+
 ### Spawn
 
 **Usage:** `chunky spawn`
