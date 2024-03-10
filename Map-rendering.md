@@ -40,20 +40,24 @@ Your world may look something like this when finished:
 
 To render the map, use the following command:
 ```
-bluemap render <world>
+bluemap render <map-id>
 ```
 
 ### Visibility limits
 
-To set a visibility limit for a world centered at 0, 0 with radius 10000, you need to edit BlueMap's `render.conf` file with something like this:
+To set a visibility limit for a world centered at 0, 0 with radius 10000, you need to edit the map's configuration file as follows:
 ```
-		minX: -10000
-		maxX: 10000
-		minZ: -10000
-		maxZ: 10000
+min-x: -10000
+max-x: 10000
+min-z: -10000
+max-z: 10000
 ```
 
-More information can be found on the [BlueMap Wiki](https://github.com/BlueMap-Minecraft/BlueMap/wiki/Configuration#the-render-configuration-renderconf). Keep in mind that the visibility limit will only affect newly rendered areas, so you may need to re-render your world to apply the limit to an existing world. If the visibility limit still doesn't seem to be updating, try clicking "Update Map" from the BlueMap menu.
+Keep in mind that the visibility limit will only affect newly rendered areas, so you may need to re-render your world to apply the limit to an existing world, which you can do with `/bluemap purge <map-id>`.
+
+If the visibility limit still doesn't seem to be updating, try clicking "Update Map" from the BlueMap menu.
+
+More information can be found on the [BlueMap Wiki](https://bluemap.bluecolored.de/).
 
 ### World border markers
 
