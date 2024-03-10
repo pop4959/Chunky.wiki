@@ -8,9 +8,13 @@ There are currently four patterns available, each of which are explained below.
 
 ***
 
+### Region
+
+The default and recommended pattern. This pattern generates regions on each annulus in a concentric square shape starting from the center. Full regions are generated efficiently using a [Hilbert space-filling curve](https://en.wikipedia.org/wiki/Hilbert_curve) on the chunks within the region which guarantees high locality.
+
 ### Concentric
 
-The default and recommended pattern. This pattern generates chunks on each annulus in a concentric square shape starting from the center.
+This pattern generates chunks on each annulus in a concentric square shape starting from the center. This was the default pattern in older versions of chunky, however was replaced by the similar but more efficient region pattern.
 
 ### Loop
 
