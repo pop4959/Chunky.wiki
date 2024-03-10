@@ -40,7 +40,7 @@ Your world may look something like this when finished:
 
 To render the map, use the following command:
 ```
-bluemap render <map-id>
+bluemap update <map-id>
 ```
 
 ### Visibility limits
