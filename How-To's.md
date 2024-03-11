@@ -5,3 +5,5 @@
 **[[Map rendering]]** - Create clean map renders for your worlds using plugins like Dynmap, Bluemap, or Squaremap.
 
 **[[Trimming chunks]]** - Remove unnecessary chunks outside of your world border.
+
+**[[Earth maps]]** - Tips and tricks to setting up earth maps using Chunky.
