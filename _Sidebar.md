@@ -11,6 +11,7 @@
     * [BlueMap](https://github.com/pop4959/Chunky/wiki/Map-rendering#bluemap)
     * [Squaremap](https://github.com/pop4959/Chunky/wiki/Map-rendering#squaremap)
   * [Trimming chunks](https://github.com/pop4959/Chunky/wiki/Trimming-chunks)
+  * [Earth maps](https://github.com/pop4959/Chunky/wiki/Earth-maps)
 * [Commands](https://github.com/pop4959/Chunky/wiki/Commands)
   * [Task Management](https://github.com/pop4959/Chunky/wiki/Commands#task-management)
     * [Start](https://github.com/pop4959/Chunky/wiki/Commands#start)
