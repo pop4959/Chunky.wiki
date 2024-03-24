@@ -30,5 +30,6 @@
 
 **Sponge**
 
+* [https://modrinth.com/mod/chunky](https://modrinth.com/mod/chunky)
 * [https://ore.spongepowered.org/pop4959/Chunky](https://ore.spongepowered.org/pop4959/Chunky)
 * [https://ci.codemc.io/view/Author/job/pop4959/job/Chunky/](https://ci.codemc.io/view/Author/job/pop4959/job/Chunky/)
