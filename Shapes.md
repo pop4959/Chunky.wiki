@@ -42,6 +42,12 @@ These examples use a radius of 2,000 (`chunky radius 2000`).
 | ------------- | ------------- |
 | ![](https://i.imgur.com/QZbT1HL.png) | ![](https://i.imgur.com/RPPmRQj.png) |
 
+### Hexagon
+
+| Top-down View | Isometric View |
+| ------------- | ------------- |
+| ![](https://i.imgur.com/nXZvY8T.png) | ![](https://i.imgur.com/fMAoP4R.png) |
+
 ### Star
 
 | Top-down View | Isometric View |
