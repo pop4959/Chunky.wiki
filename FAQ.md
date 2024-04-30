@@ -32,6 +32,8 @@ Some add-ons have been commonly known to cause issues while pre-generating. Here
 - **Starlight**: This mod is known to cause world gen to stall randomly. Temporarily remove Starlight and re-add after pre-generation.
 - **Terraform Generator**: This plugin is prone to cause Watchdog crashes due to slow generation. Temporarily increase the Watchdog timeout (max-tick-time in server.properties), or disable Watchdog.
 
+If you are still encountering issues without any add-ons installed and need some help troubleshooting, or would like to suggest a change to the above list, please join our [Discord](https://discord.gg/ZwVJukcNQG) and chat with us!
+
 #### Can I pre-generate a world that already exists?
 
 Yes, and it's completely safe. Chunky will skip chunks that already exist, and generate any missing ones.
