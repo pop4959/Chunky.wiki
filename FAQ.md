@@ -40,6 +40,10 @@ Yes, most if not all custom world generation will work. This is due to the fact 
 
 As mentioned above, Chunky isn't directly responsible for generating the chunks. Check to make sure that any modifications are compatible with your server. Also note that modifications will only take effect after they are installed, so you may need to create a new world or generate new chunks to see their impact. Data packs in particular can be tricky, as you may need to create the world and datapacks folder to install the pack before generating the spawn.
 
+#### After pre-generating there are no mobs in my world!
+
+This is normally caused by setting the `/worldborder` for the world, or the `max-world-size` setting in server.properties being smaller than the radius selected for pre-generation. Mobs do not spawn outside of the world border. If you have already pre-generated your world, the only fix is to revert to a backup or delete the chunks and pre-generate again with the proper world border size.
+
 #### My map isn't updating!
 
 Maps rendered by another plugin or mod such as Dynmap, Bluemap, or Squaremap will typically not automatically update themselves after you run chunky. Sometimes you will need to trigger a re-render manually. See [map rendering](https://github.com/pop4959/Chunky/wiki/Map-rendering) and [trimming chunks](https://github.com/pop4959/Chunky/wiki/Trimming-chunks) for more details.
