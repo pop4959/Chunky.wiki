@@ -42,7 +42,11 @@ As mentioned above, Chunky isn't directly responsible for generating the chunks.
 
 #### After pre-generating there are no mobs in my world!
 
-This is normally caused by setting the `/worldborder` for the world, or the `max-world-size` setting in server.properties being smaller than the radius selected for pre-generation. Mobs do not spawn outside of the world border. If you have already pre-generated your world, the only fix is to revert to a backup or delete the chunks and pre-generate again with the proper world border size.
+This is normally caused by setting the `/worldborder` for the world, or the `max-world-size` setting in `server.properties` being smaller than the radius selected for pre-generation. Mobs do not spawn outside of the world border. If you have already pre-generated your world, the only fix is to revert to a backup or delete the chunks and pre-generate again with the proper world border size.
+
+#### Buried treasure maps are generating empty after pre-generation.
+
+This issue is caused by [MC-218156](https://bugs.mojang.com/browse/MC-218156). You can fix this easily on Paper servers by setting `environment.treasure-maps.find-already-discovered.loot-tables` to `false` in the `paper-world-defaults.yml` configuration file, since buried treasure maps are created when the treasure chest is opened.
 
 #### My map isn't updating!
 
