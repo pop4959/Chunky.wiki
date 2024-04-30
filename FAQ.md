@@ -14,7 +14,23 @@ Chunky is designed to run as fast as possible by default. That said, your server
 - Consider using [Paper](https://papermc.io/downloads) which supports async chunks, a custom lighting engine, and numerous other improvements which greatly improve chunk generation performance.
 - If using Paper, adjust the number of worker threads used by world generation. This is especially helpful for servers with a low number of available threads. This can be done by adding the `-DPaper.WorkerThreadCount=X` flag to your start script, where X is the number of threads you have. Remove the flag when you are done generating chunks. Alternatively, this can also be set in `config/paper-global.yml` via the `worker-threads` setting. Set it back to its default when done.
 - If using Fabric, try using [Lithium](https://modrinth.com/mod/lithium) for the general improvements to server performance it provides.
-- If using a map plugin or mod such as Dynmap, BlueMap, or Squaremap, try temporarily removing or disabling it during generation. Running them simultaneously will usually cause performance to drop, and running your render afterward tends to produce better results.
+
+#### I'm experiencing degraded performance, server crashes, or server deadlocks while generating.
+
+Oftentimes this is caused by plugins, mods, and data packs (or add-ons) that are installed. Be sure to double check that the server performs as you expect if only Chunky is installed.
+
+Some add-ons have been commonly known to cause issues while pre-generating. Here is a list of them as well as any known workarounds or solutions:
+- **C2ME**: C2ME is an experimental mod that may cause various crashes due to compatibility issues with other mods. Temporarily remove C2ME if you are encountering issues while using it.
+- **Dimensional Doors**: There is a known issue with queued block entities that can cause a server deadlock during world gen. Remove Dimensional Doors.
+- **Dimensional Threading**: This mod has been known to cause numerous crashes and issues during world gen. Remove Dimensional Threading.
+- **Dynmap**: Rendering while pre-generating can cause performance issues. Temporarily disable rendering, or temporarily remove Dynmap and re-add it after pre-generation. Rendering afterward also tends to produce better results.
+- **Dynview**: "Chunk slow unload settings" can cause performance issues. Disable this option or temporarily remove Dynview and re-add after pre-generation.
+- **Galosphere**: There is a known issue with generation of pink salt shrines which can cause world gen to randomly stall. Use an older version of the mod or remove Galosphere.
+- **Iron Spellbooks**: There is an issue with the Neutral Wizard that can cause a server deadlock during world gen. Disable the mob using Bad Mobs or remove - Iron Spellbooks.
+- **Lootr**: There is a known issue in older versions with the tile ticker that can cause world gen to stall randomly. Update Lootr to the latest version, use the "disable" configuration option during pre-generation, or temporarily remove Lootr and re-add after pre-generation.
+- **MCAFabric**: There is a known issue with the spawn queue that can cause a server deadlock during world gen. Try updating or remove MCAFabric.
+- **Starlight**: This mod is known to cause world gen to stall randomly. Temporarily remove Starlight and re-add after pre-generation.
+- **Terraform Generator**: This plugin is prone to cause Watchdog crashes due to slow generation. Temporarily increase the Watchdog timeout (max-tick-time in server.properties), or disable Watchdog.
 
 #### Can I pre-generate a world that already exists?
 
