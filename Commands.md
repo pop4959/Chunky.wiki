@@ -256,4 +256,4 @@ Since Chunky 1.3.90 it is also possible to choose whether trimming is outside (d
 
 `chunky trim world square 0 0 10k` - Deletes all chunks outside of the square region in "world" centered at 0, 0 with radius 10000.
 
-`chunky trim world square 0 0 0 0 outside 0` (**Chunky 1.3.90 or later**) - Deletes all chunks outside of the square region in "world" centered at 0, 0 with radius 0 (effectively everything), where the [inhabited time](https://minecraft.fandom.com/wiki/Chunk_format) value is zero (never loaded by players).
+`chunky trim world square 0 0 0 0 outside 0` (**Chunky 1.3.90 or later**) - Deletes all chunks outside of the square region in "world" centered at 0, 0 with radius 0 (effectively everything), where the [inhabited time](https://minecraft.wiki/w/Chunk_format) value is zero (never loaded by players).
