@@ -250,7 +250,7 @@
 
 **Description:** Delete chunks outside the selection. This is effectively the opposite of the start command (which generates chunks inside the selection). Useful if you make a mistake and generate too much, or need to remove excess chunks outside of the world border. The last two arguments can also be specified to instead trim inside the selection, or only trim chunks with an inhabited time less than or equal to a given value. Keep in mind that deleted chunks cannot be restored without a backup, so exercise extreme caution and make backups before running this. The server must also be restarted after running trim to ensure that deleted chunks are not kept in memory. See [trimming chunks](https://github.com/pop4959/Chunky/wiki/Trimming-chunks) for more details.
 
-Since Chunky 1.3.90 it is also possible to choose whether trimming is outside (default) or inside of the region selected, as well as specify an [inhabited time](https://minecraft.fandom.com/wiki/Chunk_format) value (in ticks) to filter chunks to remove.
+Since Chunky 1.3.90 it is also possible to choose whether trimming is outside (default) or inside of the region selected, as well as specify an [inhabited time](https://minecraft.wiki/w/Chunk_format) value (in ticks) to filter chunks to remove.
 
 **Examples:**
 
