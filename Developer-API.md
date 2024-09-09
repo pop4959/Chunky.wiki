@@ -37,7 +37,7 @@ dependencies {
 
 ### Using the API
 
-The javadoc for Chunky can be found [here](https://popcraft.org/chunky/javadoc/).
+The javadoc for Chunky can be found [here](https://pop4959.github.io/Chunky/chunky/javadoc/).
 
 You will need to get an instance of ChunkyAPI to start using the API. This can be accomplished in Bukkit via the [ServicesManager](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/plugin/ServicesManager.html).
 
