@@ -21,7 +21,6 @@ Oftentimes this is caused by plugins, mods, and data packs (or add-ons) that are
 
 Some add-ons have been commonly known to cause issues while pre-generating. Here is a list of them as well as any known workarounds or solutions:
 - **C2ME**: C2ME is an experimental mod that may cause various crashes due to compatibility issues with other mods. Temporarily remove C2ME if you are encountering issues while using it.
-- **Dimensional Doors**: There is a known issue with queued block entities that can cause a server deadlock during world gen. Remove Dimensional Doors.
 - **Dimensional Threading**: This mod has been known to cause numerous crashes and issues during world gen. Remove Dimensional Threading.
 - **Dynmap**: Rendering while pre-generating can cause performance issues. Temporarily disable rendering, or temporarily remove Dynmap and re-add it after pre-generation. Rendering afterward also tends to produce better results.
 - **Dynview**: "Chunk slow unload settings" can cause performance issues. Disable this option or temporarily remove Dynview and re-add after pre-generation.
