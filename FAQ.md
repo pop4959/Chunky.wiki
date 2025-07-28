@@ -62,7 +62,7 @@ This is normally caused by setting the `/worldborder` for the world, or the `max
 
 #### Buried treasure maps are generating empty after pre-generation.
 
-This issue is caused by [MC-218156](https://bugs.mojang.com/browse/MC-218156). You can fix this easily on Paper servers by setting `environment.treasure-maps.find-already-discovered.loot-tables` to `false` in the `paper-world-defaults.yml` configuration file, since buried treasure maps are created when the treasure chest is opened and not when they are generated.
+This issue is caused by [MC-218156](https://bugs.mojang.com/browse/MC/issues/MC-218156). You can fix this easily on Paper servers by setting `environment.treasure-maps.find-already-discovered.loot-tables` to `false` in the `paper-world-defaults.yml` configuration file, since buried treasure maps are created when the treasure chest is opened and not when they are generated.
 
 #### My map isn't updating!
 
