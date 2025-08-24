@@ -52,6 +52,10 @@ You can use a tool like tgb's [World Size Calculator](https://onlinemo.de/world)
 
 Yes, most if not all custom world generation will work. This is due to the fact that Chunky doesn't directly generate the chunks itself, but instead delegates this work to the server. If there is a problem it is usually caused by a configuration issue or a problem with the custom world generation you are using. Also note that custom generation tends to be slower than Vanilla and can take much longer to pre-generate.
 
+#### Can I use Chunky to pre-generate my world with the DistantHorizons mod?
+
+Yes, though keep in mind that pre-generating chunks is not equivalent to rendering LODs (level of detail, for seeing far chunks from the player). The latest version of DistantHorizons (DH) has Distant Generation enabled by default which will automatically create the LODs while chunky generates chunks. This should work most of the time, however it is sometimes possible that chunk generation runs too fast for DH to process, which can result in "holes" visible in the world where it fails to create the LODs. The developers of DH are [aware of this issue](https://gitlab.com/distant-horizons-team/distant-horizons/-/issues/1072), and recommend that you either uninstall DH and run chunky first, before re-installing DH, or, alternatively temporarily disable Distant Generation in DH, or, use their LOD pre-generator to fill in the gaps after running chunky. For further help or troubleshooting please join our [Discord](https://discord.gg/ZwVJukcNQG) server.
+
 #### My custom world generation is not working!
 
 As mentioned above, Chunky isn't directly responsible for generating the chunks. Check to make sure that any modifications are compatible with your server. Also note that modifications will only take effect after they are installed, so you may need to create a new world or generate new chunks to see their impact. Data packs in particular can be tricky, as you may need to create the world and datapacks folder to install the pack before generating the spawn.
