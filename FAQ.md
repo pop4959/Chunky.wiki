@@ -36,6 +36,10 @@ If you are still encountering issues without any add-ons installed and need some
 
 Yes, and it's completely safe. Chunky will skip chunks that already exist, and generate any missing ones.
 
+#### Should I pause the game while the world is being pre-generated?
+
+No, please make sure the game is left unpaused for the best results, and to avoid potential crashes due to world saving. If you are pre-generating in Singleplayer this means avoiding using the pause menu or using the F3+P hotkey to disable the automatic pause Minecraft has when the window loses focus. Keeping the chat window open also works. For Multiplayer servers, ensure `pause-when-empty-seconds` is set to `-1` in server.properties. In all cases, avoid using commands such as `/tick freeze`. Keep in mind chunks are typically not ticked while being generated, so there should be no issue leaving the game unpaused as nothing will occur in those chunks. If you want to avoid the game time from increasing, use a command like `/gamerule doDaylightCycle false` instead.
+
 #### Will Chunky continue to generate chunks after the server is restarted?
 
 Not by default, but you can toggle the `continue-on-restart` option in the configuration to enable this feature. You may also have to reload the configuration in-game if you change this while the server is running for it to take effect. Active tasks can be saved manually by running the pause command, and are also automatically saved when the server shuts down normally.
