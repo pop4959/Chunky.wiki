@@ -26,7 +26,6 @@ Some add-ons have been commonly known to cause issues while pre-generating. Here
 - **Dynview**: "Chunk slow unload settings" can cause performance issues. Disable this option or temporarily remove Dynview and re-add after pre-generation.
 - **Galosphere**: There is a known issue with generation of pink salt shrines which can cause world gen to randomly stall. Use an older version of the mod or remove Galosphere.
 - **Iron Spellbooks**: There is an issue with the Neutral Wizard that can cause a server deadlock during world gen. Disable the mob using Bad Mobs or remove Iron Spellbooks.
-- **Lootr**: There is a known issue in older versions of Lootr with the tile ticker that can cause world gen to stall randomly. Update Lootr to the latest version, use the "disable" configuration option during pre-generation, or temporarily remove Lootr and re-add after pre-generation.
 - **Starlight**: This mod is known to cause world gen to stall randomly. Temporarily remove Starlight and re-add after pre-generation.
 - **Terraform Generator**: This plugin is prone to cause Watchdog crashes due to slow generation. Temporarily increase the Watchdog timeout (max-tick-time in server.properties), or disable Watchdog.
 
